@@ -35,8 +35,8 @@ export default function HomeHero({ lang, projects }) {
             slug,
             name,
             kind: kind[lang],
-            src: screen.src,
-            alt: screen.alt[lang],
+            src: screen?.src,
+            alt: screen?.alt[lang],
           }))}
         />
       </div>

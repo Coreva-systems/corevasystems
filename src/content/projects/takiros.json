@@ -1,8 +1,8 @@
 {
   "slug": "takiros",
-  "order": 6,
-  "featured": false,
-  "status": "building",
+  "order": 3,
+  "featured": true,
+  "status": "soon",
   "color": "#EDE6E3",
   "name": "Takiros",
   "kind": {
@@ -19,8 +19,8 @@
     "en": "Direct orders for a restaurant in Ahuachapán"
   },
   "summary": {
-    "es": "Estamos construyendo la página de Takiros Drinks and Snacks, un restaurante de snacks mexicanos.",
-    "en": "We’re building the website for Takiros Drinks and Snacks, a Mexican snack restaurant."
+    "es": "Muy pronto empezamos la página de Takiros Drinks and Snacks, un restaurante de snacks mexicanos.",
+    "en": "Soon we’ll start on the website for Takiros Drinks and Snacks, a Mexican snack restaurant."
   },
   "problem": {
     "es": "Hoy toman los pedidos a mano, por teléfono y WhatsApp, y el cliente no sabe por dónde va su comida.",

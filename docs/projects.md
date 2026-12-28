@@ -34,8 +34,8 @@ Only the files named in `coreva.json` are shown. The rest of a private repo stay
 | `screen`, `phone`, `gallery` | No | Pictures: `src`, `width`, `height`, `alt` and, in the gallery, `caption` |
 | `video` | No | A short silent demo: `src` (mp4), `poster`, `width`, `height` |
 | `color` | No | Background behind the screens, such as `#DDE4FF` |
-| `order` | No | Lower numbers go first |
-| `featured` | No | `true` to show it on the home page, which has room for four |
+| `order` | No | Lower numbers go first. Give the newest project the lowest number |
+| `featured` | No | `true` to show it on the home page, which has room for six. The first four also show in the door |
 | `hidden` | No | `true` to take it off the site |
 
 A file with a mistake is skipped and the reason is in the Vercel logs. The rest of the site keeps working.

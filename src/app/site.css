@@ -329,26 +329,21 @@ body {
 .hero {
   max-width: 1296px;
   margin: 0 auto;
-  padding: clamp(32px, 5vw, 72px) 0 0 clamp(20px, 5vw, 72px);
+  padding: clamp(32px, 5vw, 72px) clamp(20px, 5vw, 72px) 0;
   display: grid;
-  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  grid-template-columns: minmax(0, 11fr) minmax(0, 15fr);
   align-items: center;
-  gap: 40px clamp(32px, 5vw, 80px);
-}
-.hero-text {
-  padding-right: 20px;
+  gap: 40px clamp(24px, 3vw, 48px);
 }
 .door {
   --bar: clamp(26px, 3.4vw, 50px);
   /* How wide the open leaf looks, so the screens start right after it. */
-  --leaf: max(34px, 5.9vw);
-  /* Lets the screens run to the edge of the window. */
-  margin-right: min(0px, calc((1296px - 100vw) / 2));
+  --leaf: clamp(30px, 5.2vw, 76px);
   min-width: 0;
 }
 .door-stage {
   position: relative;
-  height: clamp(300px, 33vw, 480px);
+  height: clamp(300px, 32vw, 450px);
 }
 .door-frame {
   position: absolute;
@@ -357,29 +352,49 @@ body {
   border: solid var(--violet);
   border-width: var(--bar) 0 var(--bar) calc(var(--bar) * 1.1);
 }
+/* What's past the door: a colored room, so a white screen stands out in it. */
 .door-view {
+  --room: clamp(12px, 2.1vw, 30px);
   position: absolute;
   inset: var(--bar) 0 var(--bar) calc(var(--bar) * 1.1);
   padding-left: var(--leaf);
-  overflow: hidden;
-  background: #cfc4f7;
+  container-type: size;
+  display: grid;
+  place-items: center;
+  background: #c3b6f5;
 }
-.door-screens {
+.door-screen {
   position: relative;
-  height: 100%;
+  width: min(
+    calc(100cqw - 2 * var(--room)),
+    calc((100cqh - 2 * var(--room)) * 1.6)
+  );
+  aspect-ratio: 1.6;
+  overflow: hidden;
+  border: clamp(4px, 0.5vw, 7px) solid var(--ink);
+  border-radius: clamp(8px, 0.9vw, 13px);
+  background: #ffffff;
 }
-.door-view img {
+.door-screen > div {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  transition: opacity 0.5s;
+}
+.door-screen > .is-active {
+  opacity: 1;
+}
+.door-screen img {
   object-fit: cover;
   object-position: 0 0;
-  opacity: 0;
-  transform: translateX(5%);
-  transition:
-    opacity 0.6s,
-    transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
-.door-view img.is-active {
-  opacity: 1;
-  transform: none;
+.door-screen p {
+  margin: 0;
+  font-size: clamp(34px, 4.4vw, 64px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
 }
 .door-leaf {
   position: absolute;
@@ -421,7 +436,7 @@ html[data-visited] .hero {
   align-items: center;
   justify-content: space-between;
   gap: 4px 24px;
-  padding: 14px clamp(20px, 5vw, 72px) 0 0;
+  padding: 14px 0 0;
 }
 .door-tabs {
   display: flex;
@@ -1211,10 +1226,10 @@ html[data-visited] .hero {
   }
   .door {
     --bar: clamp(22px, 5vw, 44px);
-    margin-right: 0;
+    --leaf: clamp(30px, 9vw, 84px);
   }
   .door-stage {
-    height: clamp(260px, 62vw, 520px);
+    height: clamp(230px, 60vw, 520px);
   }
 }
 

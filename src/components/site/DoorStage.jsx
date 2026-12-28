@@ -43,19 +43,29 @@ export default function DoorStage({ lang, slides }) {
       <div className="door-stage">
         <span aria-hidden="true" className="door-frame" />
         <div className="door-view">
-          <div className="door-screens">
-            {slides.map(({ slug, src, alt }, i) => (
-              <Image
-                key={slug}
-                src={src}
-                alt={i === active ? alt : ""}
-                aria-hidden={i !== active}
-                fill
-                priority={i === 0}
-                sizes="(max-width: 1000px) 95vw, 60vw"
-                className={i === active ? "is-active" : undefined}
-              />
-            ))}
+          <div className="door-screen">
+            {slides.map(({ slug, name, src, alt }, i) => {
+              const isActive = i === active;
+              return (
+                <div
+                  key={slug}
+                  aria-hidden={!isActive}
+                  className={isActive ? "is-active" : undefined}
+                >
+                  {src ? (
+                    <Image
+                      src={src}
+                      alt={isActive ? alt : ""}
+                      fill
+                      priority={i === 0}
+                      sizes="(max-width: 1000px) 85vw, 560px"
+                    />
+                  ) : (
+                    <p>{name}</p>
+                  )}
+                </div>
+              );
+            })}
           </div>
         </div>
         <span aria-hidden="true" className="door-leaf">

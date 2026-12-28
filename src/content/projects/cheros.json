@@ -1,9 +1,9 @@
 {
   "slug": "cheros",
-  "order": 1,
+  "order": 2,
   "featured": true,
   "repo": "cheros-web",
-  "status": "soon",
+  "status": "building",
   "color": "#ECE9E1",
   "name": "Cheros POS",
   "kind": {

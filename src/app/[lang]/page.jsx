@@ -29,17 +29,13 @@ export const generateStaticParams = () => LOCALES.map((lang) => ({ lang }));
 
 export default render(async function Home({ lang, L }) {
   const projects = await getProjects();
-  const featured = projects.filter((project) => project.featured).slice(0, 4);
-  // CuidaCloud opens the door; the rest follow in their usual order.
-  const onDoor = featured
-    .filter((project) => project.screen)
-    .sort((a, b) => (b.slug === "cuidacloud") - (a.slug === "cuidacloud"));
+  const featured = projects.filter((project) => project.featured).slice(0, 6);
   const academy = projects.find(({ slug }) => slug === "tagi-academy");
 
   return (
     <Shell lang={lang} home>
       <LoadingScreen />
-      <HomeHero lang={lang} projects={onDoor} />
+      <HomeHero lang={lang} projects={featured.slice(0, 4)} />
       <section className="wrap section">
         <div className="section-head">
           <h2 className="h2">{L("Proyectos", "Our work")}</h2>

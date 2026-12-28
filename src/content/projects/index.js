@@ -8,10 +8,10 @@ import takiros from "./takiros.json";
 // The projects kept in this repo. A repo of the organization can add its own,
 // or replace one of these, with a coreva.json file: see docs/projects.md.
 export const LOCAL_PROJECTS = [
-  cheros,
-  cuidacloud,
-  clinicaArias,
-  corevaLogistics,
   tagiAcademy,
+  cheros,
   takiros,
+  cuidacloud,
+  corevaLogistics,
+  clinicaArias,
 ];

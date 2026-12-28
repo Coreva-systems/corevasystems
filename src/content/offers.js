@@ -161,8 +161,8 @@ export const SOLUTIONS = [
       ["Usted solo confirma", "You just confirm"],
     ],
     proof: [
-      "Lo estamos construyendo para Takiros, en Ahuachapán.",
-      "We’re building this for Takiros, in Ahuachapán.",
+      "Muy pronto lo haremos para Takiros, en Ahuachapán.",
+      "Soon we’ll build this for Takiros, in Ahuachapán.",
     ],
     href: "/projects/takiros",
   },
@@ -189,7 +189,10 @@ export const SOLUTIONS = [
   },
   {
     title: ["Cobrar y llevar el inventario", "Take payments and track stock"],
-    outcome: ["Con Cheros POS, en diseño.", "With Cheros POS, in design."],
+    outcome: [
+      "Con Cheros POS, en desarrollo.",
+      "With Cheros POS, in development.",
+    ],
     summary: [
       "Hoy cierra el día sin saber bien cuánto vendió ni qué falta.",
       "Today you close without really knowing what you sold or what’s missing.",
@@ -203,8 +206,8 @@ export const SOLUTIONS = [
       ["El total del día, claro", "A clear total for the day"],
     ],
     proof: [
-      "Para esto es Cheros POS, en diseño.",
-      "This is what Cheros POS is for, in design.",
+      "Para esto es Cheros POS, en desarrollo.",
+      "This is what Cheros POS is for, in development.",
     ],
     href: "/projects/cheros",
   },
@@ -305,8 +308,8 @@ export const INDUSTRIES = [
       ["Punto de venta con Cheros", "Point of sale with Cheros"],
     ],
     proof: [
-      "Cheros POS se está diseñando para negocios como el suyo.",
-      "Cheros POS is being designed for businesses like yours.",
+      "Cheros POS se está construyendo para negocios como el suyo.",
+      "Cheros POS is being built for businesses like yours.",
     ],
     href: "/projects/cheros",
   },
@@ -322,8 +325,8 @@ export const INDUSTRIES = [
       ],
     ],
     proof: [
-      "Cheros POS se está diseñando para tiendas como la suya.",
-      "Cheros POS is being designed for shops like yours.",
+      "Cheros POS se está construyendo para tiendas como la suya.",
+      "Cheros POS is being built for shops like yours.",
     ],
     href: "/projects/cheros",
   },
@@ -339,8 +342,8 @@ export const INDUSTRIES = [
       ["Cotizaciones por WhatsApp", "Quotes on WhatsApp"],
     ],
     proof: [
-      "Cheros POS se está diseñando también para ferreterías.",
-      "Cheros POS is being designed for hardware stores too.",
+      "Cheros POS se está construyendo también para ferreterías.",
+      "Cheros POS is being built for hardware stores too.",
     ],
     href: "/projects/cheros",
   },

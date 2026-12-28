@@ -1,7 +1,7 @@
 {
   "slug": "tagi-academy",
-  "order": 5,
-  "featured": false,
+  "order": 1,
+  "featured": true,
   "status": "soon",
   "color": "#E6E1EE",
   "name": "Tagi Academy",
