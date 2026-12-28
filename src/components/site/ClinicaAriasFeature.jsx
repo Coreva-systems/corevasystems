@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { Button } from "@/components/site/Button";
 import Scallop from "@/components/site/Scallop";
 import { translator } from "@/lib/translator";
 
@@ -71,6 +72,14 @@ export default function ClinicaAriasFeature({ lang }) {
                 "The website of a dental clinic in Atiquizaya, El Salvador. Patients see the services, the address and how to book."
               )}
             </p>
+            <Button
+              href="https://www.clinicaariasdent.com"
+              background="#FFFFFF"
+              color="#0A506B"
+              style={{ marginTop: "24px" }}
+            >
+              {L("Visitar la página", "Visit the website")}
+            </Button>
           </div>
         </div>
       </div>

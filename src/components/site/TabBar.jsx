@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { translator } from "@/lib/translator";
 import { OFFER_PAGES, PAGES } from "@/content/navigation";
+import LinkPending from "@/components/site/LinkPending";
 import { color } from "@/components/site/styles";
 
 const TABS = [
@@ -57,6 +58,7 @@ export default function TabBar({ lang }) {
               <path d={icon} />
             </svg>
             {L(...name)}
+            <LinkPending />
           </Link>
         );
       })}

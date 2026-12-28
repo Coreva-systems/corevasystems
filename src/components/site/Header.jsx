@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { translator } from "@/lib/translator";
 import { HEADER_PAGES, PAGES } from "@/content/navigation";
+import LinkPending from "@/components/site/LinkPending";
 import Logo from "@/components/site/Logo";
 import { color } from "@/components/site/styles";
 
@@ -20,6 +21,7 @@ export default function Header({ lang }) {
         <Link href={`/${lang}`} className="site-brand">
           <Logo />
           Coreva Systems
+          <LinkPending />
         </Link>
         <nav className="site-nav" aria-label={L("Principal", "Main")}>
           {HEADER_PAGES.map((key) => {
@@ -35,6 +37,7 @@ export default function Header({ lang }) {
                 }}
               >
                 {L(...name)}
+                <LinkPending />
               </Link>
             );
           })}
@@ -45,9 +48,11 @@ export default function Header({ lang }) {
           lang={other}
         >
           {L("English", "Español")}
+          <LinkPending />
         </Link>
         <Link className="site-contact" href={`/${lang}/contact`}>
           {L(...PAGES.contact.name)}
+          <LinkPending />
         </Link>
       </div>
     </header>

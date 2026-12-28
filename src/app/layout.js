@@ -1,5 +1,6 @@
 import localFont from "next/font/local";
 import Script from "next/script";
+import LiveChat from "@/components/LiveChat";
 import "./globals.css";
 
 const familjen = localFont({
@@ -21,9 +22,9 @@ const SITE_TITLE = "Coreva Systems, digitalizando El Salvador";
 const SITE_DESCRIPTION =
   "Coreva Systems is an agency in Los Angeles that builds websites, point of sale and software for businesses in El Salvador and Latin America.";
 
-// Runs before the first paint: people who already saw the loading screen in
-// this visit don't see it again.
-const VISITED_SCRIPT = `try{if(sessionStorage.getItem("coreva-visited"))document.documentElement.dataset.visited=""}catch(e){}`;
+// Runs before the first paint. The loading screen is skipped for people who
+// already saw it in this visit, and on slow or data-saving connections.
+const VISITED_SCRIPT = `try{var c=navigator.connection||{};if(c.saveData||/2g/.test(c.effectiveType)||sessionStorage.getItem("coreva-visited"))document.documentElement.dataset.visited=""}catch(e){}`;
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
 const GOOGLE_ADS_ID = process.env.NEXT_PUBLIC_GOOGLE_ADS_ID;
@@ -148,18 +149,7 @@ export default function RootLayout({ children }) {
         )}
 
         {TAWK_PROPERTY_ID && TAWK_WIDGET_ID && (
-          <>
-            {/* On phones the chat bubble sits above the bottom menu. */}
-            <Script id="tawk-position" strategy="afterInteractive">
-              {`window.Tawk_API=window.Tawk_API||{};window.Tawk_API.customStyle={visibility:{desktop:{position:"br",xOffset:20,yOffset:20},mobile:{position:"br",xOffset:10,yOffset:76}}};`}
-            </Script>
-            <Script
-              id="tawk-to"
-              strategy="lazyOnload"
-              src={`https://embed.tawk.to/${TAWK_PROPERTY_ID}/${TAWK_WIDGET_ID}`}
-              crossOrigin="*"
-            />
-          </>
+          <LiveChat propertyId={TAWK_PROPERTY_ID} widgetId={TAWK_WIDGET_ID} />
         )}
       </body>
     </html>

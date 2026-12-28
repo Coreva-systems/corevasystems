@@ -3,7 +3,7 @@ import Scallop from "@/components/site/Scallop";
 import { type, wrap } from "@/components/site/styles";
 
 // A colored band that introduces a project and links to it. `size="large"` is
-// the homepage version. Children (a gallery, for example) go below, full width.
+// the homepage version; `secondary` is an extra text link. Children (a gallery, for example) go below, full width.
 export default function Teaser({
   size,
   from,
@@ -17,6 +17,7 @@ export default function Teaser({
   action,
   buttonBackground,
   buttonColor,
+  secondary,
   children,
 }) {
   const large = size === "large";
@@ -53,9 +54,27 @@ export default function Teaser({
           >
             {text}
           </p>
-          <Button href={href} background={buttonBackground} color={buttonColor}>
-            {action}
-          </Button>
+          <div
+            style={{
+              display: "flex",
+              flexWrap: "wrap",
+              alignItems: "center",
+              gap: "12px 28px",
+            }}
+          >
+            <Button
+              href={href}
+              background={buttonBackground}
+              color={buttonColor}
+            >
+              {action}
+            </Button>
+            {secondary && (
+              <a href={secondary.href} className="text-link">
+                {secondary.label}
+              </a>
+            )}
+          </div>
         </div>
         <div
           style={{
