@@ -89,7 +89,7 @@ export default function ProjectPage({ lang, project, next }) {
           <section className="band-mist">
             <div className="wrap section split">
               <h2 className="h2 split-side">
-                {project.status === "live" || project.status === "prototype"
+                {["live", "prototype", "concept"].includes(project.status)
                   ? L("Lo que incluye", "What it includes")
                   : L("Lo que va a incluir", "What it will include")}
               </h2>

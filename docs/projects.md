@@ -27,7 +27,7 @@ Only the files named in `coreva.json` are shown. The rest of a private repo stay
 | Field | Needed | What it is |
 | --- | --- | --- |
 | `slug` | Yes | The address: `/projects/slug`. Lowercase letters, numbers and dashes. |
-| `status` | Yes | `live`, `soon`, `building` or `prototype` |
+| `status` | Yes | `live`, `soon`, `building`, `prototype` or `concept` |
 | `name` | Yes | The project's name |
 | `kind`, `headline`, `summary`, `problem`, `solution` | Yes | Texts, each with `es` and `en` |
 | `client`, `year`, `features`, `stack`, `links`, `note` | No | Left out of the page when missing. Links must start with `https://`. |

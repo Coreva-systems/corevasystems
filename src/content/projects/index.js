@@ -2,6 +2,7 @@ import cheros from "./cheros.json";
 import clinicaArias from "./clinica-arias.json";
 import corevaLogistics from "./coreva-logistics.json";
 import cuidacloud from "./cuidacloud.json";
+import pupuseria from "./pupuseria.json";
 import tagiAcademy from "./tagi-academy.json";
 import takiros from "./takiros.json";
 
@@ -12,6 +13,7 @@ export const LOCAL_PROJECTS = [
   cheros,
   takiros,
   cuidacloud,
+  pupuseria,
   corevaLogistics,
   clinicaArias,
 ];

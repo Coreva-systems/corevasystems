@@ -2,7 +2,7 @@
 // so nothing is trusted: unknown fields are dropped, links must be https and a
 // file with a mistake is reported instead of breaking the site.
 
-export const STATUSES = ["live", "soon", "building", "prototype"];
+export const STATUSES = ["live", "soon", "building", "prototype", "concept"];
 
 const MAX_TEXT = 600;
 const isObject = (v) => v && typeof v === "object" && !Array.isArray(v);

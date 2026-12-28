@@ -1,0 +1,116 @@
+{
+  "slug": "pupuseria",
+  "order": 5,
+  "featured": true,
+  "status": "concept",
+  "color": "#DFE8E1",
+  "name": "Pupusería",
+  "kind": {
+    "es": "Página web y pedidos",
+    "en": "Website and ordering"
+  },
+  "client": {
+    "es": "Negocio de ejemplo",
+    "en": "Sample business"
+  },
+  "year": "2026",
+  "headline": {
+    "es": "Del comal al teléfono del cliente",
+    "en": "From the comal to the customer’s phone"
+  },
+  "summary": {
+    "es": "Un concepto que muestra cómo se vería una pupusería en línea.",
+    "en": "A concept that shows what a pupusería could look like online."
+  },
+  "problem": {
+    "es": "Muchas pupuserías reciben los pedidos por teléfono y en papel mientras el comal está lleno.",
+    "en": "Many pupuserías take orders by phone and on paper while the comal is full."
+  },
+  "solution": {
+    "es": "El cliente ve el menú, arma su pedido y lo manda por WhatsApp ya escrito, con el total.",
+    "en": "Customers see the menu, build their order and send it on WhatsApp, written out with the total."
+  },
+  "features": [
+    {
+      "es": "Menú que se cambia fácil",
+      "en": "A menu that’s easy to change"
+    },
+    {
+      "es": "Pedidos para llevar o a domicilio",
+      "en": "Orders for pickup or delivery"
+    },
+    {
+      "es": "El pedido llega escrito por WhatsApp",
+      "en": "Orders arrive written out on WhatsApp"
+    },
+    {
+      "es": "Estado del pedido",
+      "en": "Order status"
+    }
+  ],
+  "screen": {
+    "src": "/images/projects/pupuseria-home.webp",
+    "width": 1350,
+    "height": 844,
+    "alt": {
+      "es": "Inicio de la página de una pupusería de ejemplo",
+      "en": "Home page of a sample pupusería"
+    }
+  },
+  "phone": {
+    "src": "/images/projects/pupuseria-phone.webp",
+    "width": 540,
+    "height": 1097,
+    "alt": {
+      "es": "El menú en un teléfono",
+      "en": "The menu on a phone"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/pupuseria-home.webp",
+      "width": 1350,
+      "height": 844,
+      "alt": {
+        "es": "Inicio de la página de una pupusería de ejemplo",
+        "en": "Home page of a sample pupusería"
+      },
+      "caption": {
+        "es": "La página de inicio",
+        "en": "The home page"
+      }
+    },
+    {
+      "src": "/images/projects/pupuseria-menu.webp",
+      "width": 1350,
+      "height": 844,
+      "alt": {
+        "es": "Menú con seis pupusas y un pedido de $6.50",
+        "en": "Menu with six pupusas and a $6.50 order"
+      },
+      "caption": {
+        "es": "El cliente arma su pedido",
+        "en": "Customers build their order"
+      }
+    },
+    {
+      "src": "/images/projects/pupuseria-status.webp",
+      "width": 1350,
+      "height": 844,
+      "alt": {
+        "es": "Pantalla que dice que el pedido está en el comal",
+        "en": "Screen saying the order is on the comal"
+      },
+      "caption": {
+        "es": "Y sabe cuándo pasar a traerlo",
+        "en": "And know when to pick it up"
+      }
+    }
+  ],
+  "stack": [],
+  "links": [],
+  "note": {
+    "es": "Es un concepto. El negocio, los pedidos y los precios son de ejemplo.",
+    "en": "This is a concept. The business, orders and prices are examples."
+  }
+}
