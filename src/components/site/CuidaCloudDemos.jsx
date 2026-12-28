@@ -17,6 +17,8 @@ export default function CuidaCloudDemos({ lang }) {
       items={[
         {
           src: "/images/projects/brisalma-home.webp",
+          href: "https://brisalma.cuidacloud.com",
+          action: L("Probar esta demo", "Try this demo"),
           width: 1350,
           height: 844,
           alt: L(
@@ -30,6 +32,8 @@ export default function CuidaCloudDemos({ lang }) {
         },
         {
           src: "/images/projects/brisalma-booking.webp",
+          href: "https://brisalma.cuidacloud.com",
+          action: L("Probar esta demo", "Try this demo"),
           width: 1350,
           height: 844,
           alt: L(
@@ -40,6 +44,8 @@ export default function CuidaCloudDemos({ lang }) {
         },
         {
           src: "/images/projects/brisalma-dental.webp",
+          href: "https://brisalmadental.cuidacloud.com",
+          action: L("Probar esta demo", "Try this demo"),
           width: 1350,
           height: 844,
           alt: L(

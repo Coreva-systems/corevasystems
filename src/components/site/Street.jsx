@@ -1,6 +1,29 @@
 import Image from "next/image";
 import Link from "next/link";
+import LinkPending from "@/components/site/LinkPending";
 import { translator } from "@/lib/translator";
+
+// The little sign that says each shop can be opened.
+function Sign({ children }) {
+  return (
+    <span aria-hidden="true" className="shop-sign">
+      {children}
+      <LinkPending />
+      <svg
+        width="18"
+        height="18"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="3"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+      >
+        <path d="M9 5l7 7-7 7" />
+      </svg>
+    </span>
+  );
+}
 
 // Chips and a drink, until Takiros has its own pictures.
 function SnackWindow() {
@@ -78,6 +101,7 @@ export default function Street({ lang }) {
           >
             Cheros POS
           </span>
+          <Sign>{L("Entrar", "Step in")}</Sign>
           <span
             style={{ display: "flex", alignItems: "flex-end", gap: "16px" }}
           >
@@ -116,7 +140,7 @@ export default function Street({ lang }) {
                   objectPosition: "50% 50%",
                   background: "#FFC02E",
                 }}
-                sizes="(max-width: 860px) 90vw, 820px"
+                sizes="170px"
               />
             </span>
             <span
@@ -203,6 +227,7 @@ export default function Street({ lang }) {
           >
             Tagi Academy
           </span>
+          <Sign>{L("Entrar", "Step in")}</Sign>
           <span
             style={{ display: "flex", alignItems: "flex-end", gap: "16px" }}
           >
@@ -442,11 +467,8 @@ export default function Street({ lang }) {
         </span>
       </Link>
       <Link
-        href={`/${lang}/projects/cuidacloud`}
-        aria-label={L(
-          "CuidaCloud, ver el proyecto",
-          "CuidaCloud, see the project"
-        )}
+        href={`/${lang}/projects/cuidacloud#demos`}
+        aria-label={L("CuidaCloud, ver la demo", "CuidaCloud, see the demo")}
         style={{
           flex: "1 1 0",
           minWidth: 0,
@@ -495,6 +517,7 @@ export default function Street({ lang }) {
           >
             CuidaCloud
           </span>
+          <Sign>{L("Ver la demo", "See the demo")}</Sign>
           <span
             style={{ display: "flex", alignItems: "flex-end", gap: "16px" }}
           >
@@ -666,6 +689,7 @@ export default function Street({ lang }) {
           >
             Takiros
           </span>
+          <Sign>{L("Entrar", "Step in")}</Sign>
           <span
             style={{ display: "flex", alignItems: "flex-end", gap: "16px" }}
           >
@@ -763,6 +787,7 @@ export default function Street({ lang }) {
           >
             Clínica Arias
           </span>
+          <Sign>{L("Entrar", "Step in")}</Sign>
           <span
             style={{ display: "flex", alignItems: "flex-end", gap: "16px" }}
           >
@@ -798,7 +823,7 @@ export default function Street({ lang }) {
                   objectPosition: "0 0",
                   background: "#0A506B",
                 }}
-                sizes="(max-width: 860px) 90vw, 820px"
+                sizes="170px"
               />
             </span>
             <span

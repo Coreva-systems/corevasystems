@@ -95,6 +95,10 @@ export default render(function Projects({ lang, L }) {
         action={L("Entrar a CuidaCloud", "Step into CuidaCloud")}
         buttonBackground="#FFFFFF"
         buttonColor={color.navy}
+        secondary={{
+          href: "https://brisalma.cuidacloud.com",
+          label: L("Probar la demo", "Try the demo"),
+        }}
       >
         <CuidaCloudDemos lang={lang} />
       </Teaser>

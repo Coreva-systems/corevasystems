@@ -84,6 +84,10 @@ export default render(function Home({ lang, L }) {
         action={L("Conocer CuidaCloud", "Meet CuidaCloud")}
         buttonBackground="#FFFFFF"
         buttonColor={color.navy}
+        secondary={{
+          href: "https://brisalma.cuidacloud.com",
+          label: L("Probar la demo", "Try the demo"),
+        }}
       />
       <Directory lang={lang} from={color.navy} />
       <Scallop from={color.night} />

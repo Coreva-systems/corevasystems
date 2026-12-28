@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { translator } from "@/lib/translator";
 import { PAGES } from "@/content/navigation";
+import LinkPending from "@/components/site/LinkPending";
 import { color, wrap } from "@/components/site/styles";
 
 const linkStyle = {
@@ -90,8 +91,14 @@ export default function Footer({ lang }) {
                 <p style={{ margin: "0 0 8px", fontWeight: 700 }}>{title}</p>
                 {links.map(([label, href]) =>
                   href.startsWith("/") ? (
-                    <Link key={href} href={`/${lang}${href}`} style={linkStyle}>
+                    <Link
+                      key={href}
+                      href={`/${lang}${href}`}
+                      prefetch={false}
+                      style={linkStyle}
+                    >
                       {label}
+                      <LinkPending />
                     </Link>
                   ) : (
                     <a key={href} href={href} style={linkStyle}>

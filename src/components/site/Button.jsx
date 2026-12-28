@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { translator } from "@/lib/translator";
 import { WHATSAPP_NUMBER } from "@/lib/whatsapp";
+import LinkPending from "@/components/site/LinkPending";
 import { color as palette } from "@/components/site/styles";
 
 export function Button({
@@ -28,7 +29,10 @@ export function Button({
   };
 
   return href.startsWith("/") ? (
-    <Link {...props}>{children}</Link>
+    <Link {...props}>
+      {children}
+      <LinkPending />
+    </Link>
   ) : (
     <a {...props}>{children}</a>
   );

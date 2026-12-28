@@ -269,7 +269,7 @@ export default function CuidaCloudFeature({ lang }) {
             </Button>
           </div>
         </div>
-        <div id="demos">
+        <div id="demos" className="anchor">
           <CuidaCloudDemos lang={lang} />
           <div
             style={{

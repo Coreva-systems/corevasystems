@@ -47,6 +47,28 @@ function Arrow({ label, onClick, background, color, d }) {
   );
 }
 
+function Picture({ item }) {
+  return (
+    <Image
+      src={item.src}
+      alt={item.alt}
+      width={item.width}
+      height={item.height}
+      sizes="(max-width: 976px) 84vw, 820px"
+      style={{
+        display: "block",
+        width: "100%",
+        height: "auto",
+        aspectRatio: 1.6,
+        objectFit: "cover",
+        objectPosition: "0 0",
+        // Holds the place while the picture arrives.
+        background: "rgba(128, 128, 128, 0.18)",
+      }}
+    />
+  );
+}
+
 // Scrolling down the page moves the pictures sideways; after the last one the
 // page goes on. The arrows and a swipe work too, and a button skips the rest.
 // People who prefer less motion get a plain row they can swipe.
@@ -113,14 +135,21 @@ export default function ScrollGallery({
 
   const isPinned = () => window.matchMedia(PINNED).matches;
 
+  const goTo = (i) => {
+    const { start, length } = measure();
+    window.scrollTo({ top: start + (i / last) * length, behavior: "smooth" });
+  };
+
+  // A link reached with the keyboard may be off to the side.
+  const reveal = (i) => {
+    if (!isPinned() || i === index) return;
+    view.current.scrollLeft = 0;
+    goTo(i);
+  };
+
   const move = (direction) => {
     if (isPinned()) {
-      const { start, length } = measure();
-      const next = clamp(index + direction, 0, last);
-      window.scrollTo({
-        top: start + (next / last) * length,
-        behavior: "smooth",
-      });
+      goTo(clamp(index + direction, 0, last));
       return;
     }
     const [first, second] = track.current.children;
@@ -184,23 +213,15 @@ export default function ScrollGallery({
           onTouchEnd={onTouchEnd}
         >
           <ul ref={track} className="gallery-track">
-            {items.map((item) => (
+            {items.map((item, i) => (
               <li key={item.src}>
-                <Image
-                  src={item.src}
-                  alt={item.alt}
-                  width={item.width}
-                  height={item.height}
-                  sizes="(max-width: 976px) 84vw, 820px"
-                  style={{
-                    display: "block",
-                    width: "100%",
-                    height: "auto",
-                    aspectRatio: 1.6,
-                    objectFit: "cover",
-                    objectPosition: "0 0",
-                  }}
-                />
+                {item.href ? (
+                  <a href={item.href} tabIndex={-1} aria-hidden="true">
+                    <Picture item={item} />
+                  </a>
+                ) : (
+                  <Picture item={item} />
+                )}
                 <p
                   style={{
                     margin: "14px 0 0",
@@ -210,6 +231,16 @@ export default function ScrollGallery({
                 >
                   {item.caption}
                 </p>
+                {item.href && (
+                  <a
+                    href={item.href}
+                    aria-label={`${item.action}: ${item.caption}`}
+                    className="gallery-link"
+                    onFocus={() => reveal(i)}
+                  >
+                    {item.action}
+                  </a>
+                )}
               </li>
             ))}
           </ul>
