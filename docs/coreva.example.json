@@ -1,0 +1,72 @@
+{
+  "slug": "mi-proyecto",
+  "status": "building",
+  "order": 10,
+  "featured": false,
+  "color": "#DDE4FF",
+  "name": "Mi proyecto",
+  "kind": {
+    "es": "Página web",
+    "en": "Website"
+  },
+  "client": {
+    "es": "Nombre del cliente",
+    "en": "Client name"
+  },
+  "year": "2027",
+  "headline": {
+    "es": "Lo que logra, en una frase",
+    "en": "What it achieves, in one sentence"
+  },
+  "summary": {
+    "es": "Qué es y para quién.",
+    "en": "What it is and who it’s for."
+  },
+  "problem": {
+    "es": "Qué pasaba antes.",
+    "en": "What was happening before."
+  },
+  "solution": {
+    "es": "Qué construimos.",
+    "en": "What we built."
+  },
+  "features": [
+    {
+      "es": "Primera función",
+      "en": "First feature"
+    },
+    {
+      "es": "Segunda función",
+      "en": "Second feature"
+    }
+  ],
+  "screen": {
+    "src": "coreva/screen.webp",
+    "width": 1350,
+    "height": 844,
+    "alt": {
+      "es": "Inicio del proyecto",
+      "en": "Project home page"
+    }
+  },
+  "phone": {
+    "src": "coreva/phone.webp",
+    "width": 390,
+    "height": 844,
+    "alt": {
+      "es": "El proyecto en un teléfono",
+      "en": "The project on a phone"
+    }
+  },
+  "gallery": [],
+  "stack": ["Next.js", "Vercel"],
+  "links": [
+    {
+      "label": {
+        "es": "Visitar la página",
+        "en": "Visit the website"
+      },
+      "href": "https://ejemplo.com"
+    }
+  ]
+}

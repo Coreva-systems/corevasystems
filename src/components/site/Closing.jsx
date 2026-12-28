@@ -1,31 +1,19 @@
 import { translator } from "@/lib/translator";
 import { MessageButton } from "@/components/site/Button";
-import { type, wrap } from "@/components/site/styles";
 
 export default function Closing({ lang }) {
   const L = translator(lang);
 
   return (
-    <section>
-      <div
-        style={{
-          ...wrap,
-          paddingTop: "clamp(64px, 8vw, 112px)",
-          paddingBottom: "clamp(64px, 8vw, 112px)",
-          display: "flex",
-          flexWrap: "wrap",
-          alignItems: "center",
-          justifyContent: "space-between",
-          gap: "24px 48px",
-        }}
-      >
-        <h2 style={{ ...type.h2, maxWidth: "14em" }}>
+    <section className="band-violet">
+      <div className="wrap section closing">
+        <h2 className="h2">
           {L(
-            "Cuénteme de su negocio y vemos por dónde empezar",
-            "Tell me about your business and we’ll see where to start"
+            "Cuéntenos de su negocio y vemos por dónde empezar",
+            "Tell us about your business and we’ll see where to start"
           )}
         </h2>
-        <MessageButton lang={lang} />
+        <MessageButton lang={lang} variant="light" />
       </div>
     </section>
   );

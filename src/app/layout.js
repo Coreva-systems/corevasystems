@@ -9,15 +9,6 @@ const familjen = localFont({
   display: "swap",
 });
 
-// Only for the CuidaCloud wordmark.
-const nunito = localFont({
-  src: "./fonts/nunito-900.woff2",
-  weight: "900",
-  variable: "--font-nunito",
-  display: "swap",
-  preload: false,
-});
-
 const SITE_TITLE = "Coreva Systems, digitalizando El Salvador";
 const SITE_DESCRIPTION =
   "Coreva Systems is an agency in Los Angeles that builds websites, point of sale and software for businesses in El Salvador and Latin America.";
@@ -102,7 +93,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={`${familjen.className} ${nunito.variable}`}>
+      <body className={familjen.className}>
         <script dangerouslySetInnerHTML={{ __html: VISITED_SCRIPT }} />
         <Script
           id="organization-jsonld"

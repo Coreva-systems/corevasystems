@@ -1,16 +1,14 @@
 import { Button } from "@/components/site/Button";
-import Cats from "@/components/site/Cats";
-import CherosFeature from "@/components/site/CherosFeature";
+import AcademyBand from "@/components/site/AcademyBand";
 import ContactPicker from "@/components/site/ContactPicker";
-import Directory from "@/components/site/Directory";
 import HomeHero from "@/components/site/HomeHero";
 import LoadingScreen from "@/components/site/LoadingScreen";
-import NameYourShop from "@/components/site/NameYourShop";
-import Nubi from "@/components/site/Nubi";
-import Scallop from "@/components/site/Scallop";
+import Process from "@/components/site/Process";
+import ProjectCard from "@/components/site/ProjectCard";
+import ServiceList from "@/components/site/ServiceList";
 import Shell from "@/components/site/Shell";
-import Teaser from "@/components/site/Teaser";
-import { color } from "@/components/site/styles";
+import Toolbox from "@/components/site/Toolbox";
+import { getProjects } from "@/lib/projects";
 import { createPage } from "@/lib/createPage";
 import { LOCALES } from "@/lib/locales";
 
@@ -21,77 +19,47 @@ const { generateMetadata, render } = createPage({
     "Coreva Systems, websites and software for El Salvador",
   ],
   description: [
-    "Páginas web, puntos de venta y sistemas para negocios de El Salvador y Latinoamérica, y clases de tecnología para niños y adultos.",
-    "Websites, point of sale and software for businesses in El Salvador and Latin America, plus technology classes for kids and adults.",
+    "Páginas web, sistemas y apps para negocios de El Salvador y Latinoamérica.",
+    "Websites, software and apps for businesses in El Salvador and Latin America.",
   ],
 });
 
 export { generateMetadata };
 export const generateStaticParams = () => LOCALES.map((lang) => ({ lang }));
 
-const NUBI = { width: "min(100%, 300px)", height: "auto", overflow: "visible" };
+export default render(async function Home({ lang, L }) {
+  const projects = await getProjects();
+  const featured = projects.filter((project) => project.featured).slice(0, 4);
+  // CuidaCloud opens the door; the rest follow in their usual order.
+  const onDoor = featured
+    .filter((project) => project.screen)
+    .sort((a, b) => (b.slug === "cuidacloud") - (a.slug === "cuidacloud"));
+  const academy = projects.find(({ slug }) => slug === "tagi-academy");
 
-export default render(function Home({ lang, L }) {
   return (
     <Shell lang={lang} home>
       <LoadingScreen />
-      <HomeHero lang={lang} />
-      <NameYourShop lang={lang} />
-      <div style={{ height: "clamp(64px, 8vw, 112px)" }} />
-      <CherosFeature
-        lang={lang}
-        edge="#FFFFFF"
-        action={
-          <Button href={`/${lang}/projects/cheros`} background="#151515">
-            {L("Conocer Cheros", "Meet Cheros")}
+      <HomeHero lang={lang} projects={onDoor} />
+      <section className="wrap section">
+        <div className="section-head">
+          <h2 className="h2">{L("Proyectos", "Our work")}</h2>
+          <Button href={`/${lang}/projects`} variant="line">
+            {L("Ver todos", "See all")}
           </Button>
-        }
-      />
-      <Teaser
-        size="large"
-        from={color.yellow}
-        background={color.black}
-        color="#FFFFFF"
-        title={L(
-          "Digitalizar un país empieza por enseñarle a su gente",
-          "Taking a country digital starts with teaching its people"
-        )}
-        text={L(
-          "Tagi Academy es la escuela de Coreva Systems. Campamentos para niños y clases para adultos sin título. Muy pronto.",
-          "Tagi Academy is the Coreva Systems school. Camps for kids and classes for adults without a degree. Coming soon."
-        )}
-        art={<Cats />}
-        href={`/${lang}/academy`}
-        action={L("Entrar a la academia", "Visit the academy")}
-        buttonBackground={color.coral}
-        buttonColor={color.black}
-      />
-      <Teaser
-        size="large"
-        from={color.black}
-        background={color.navy}
-        color="#FFFFFF"
-        title={L(
-          "Digitalizando El Salvador, clínica por clínica",
-          "Taking El Salvador digital, one clinic at a time"
-        )}
-        text={L(
-          "CuidaCloud saca a las clínicas del papel: citas en línea y expedientes en pantalla. En desarrollo, con demo para probar.",
-          "CuidaCloud gets clinics off paper: online booking and records on screen. In development, with a demo to try."
-        )}
-        art={<Nubi style={NUBI} />}
-        href={`/${lang}/projects/cuidacloud`}
-        action={L("Conocer CuidaCloud", "Meet CuidaCloud")}
-        buttonBackground="#FFFFFF"
-        buttonColor={color.navy}
-        secondary={{
-          href: "https://brisalma.cuidacloud.com",
-          label: L("Probar la demo", "Try the demo"),
-        }}
-      />
-      <Directory lang={lang} from={color.navy} />
-      <Scallop from={color.night} />
-      <ContactPicker lang={lang} />
+        </div>
+        <div className="project-grid">
+          {featured.map((project) => (
+            <ProjectCard key={project.slug} lang={lang} project={project} />
+          ))}
+        </div>
+      </section>
+      <Process lang={lang} />
+      <ServiceList lang={lang} />
+      <AcademyBand lang={lang} project={academy} />
+      <Toolbox lang={lang} />
+      <div className="band-mist">
+        <ContactPicker lang={lang} />
+      </div>
     </Shell>
   );
 });

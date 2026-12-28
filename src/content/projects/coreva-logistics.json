@@ -1,0 +1,127 @@
+{
+  "slug": "coreva-logistics",
+  "order": 4,
+  "featured": true,
+  "status": "prototype",
+  "color": "#FFE3CF",
+  "name": "Coreva Logistics",
+  "kind": {
+    "es": "Panel web y app móvil",
+    "en": "Web dashboard and mobile app"
+  },
+  "client": {
+    "es": "Proyecto propio",
+    "en": "Our own project"
+  },
+  "year": "2026",
+  "headline": {
+    "es": "Una foto del papel, y despacho ya ve la carga",
+    "en": "One photo of the paperwork, and dispatch sees the load"
+  },
+  "summary": {
+    "es": "Un panel para despacho y una app para choferes que lee documentos de envío desde una foto.",
+    "en": "A dashboard for dispatch and an app for drivers that reads shipping documents from a photo."
+  },
+  "problem": {
+    "es": "La carga todavía se mueve en papel. El chofer firma, despacho llama para saber dónde va el camión y alguien vuelve a escribir los mismos números.",
+    "en": "Freight still moves on paper. The driver signs, dispatch calls to ask where the truck is and someone types the same numbers again."
+  },
+  "solution": {
+    "es": "El chofer toma una foto, la inteligencia artificial llena los datos y despacho sigue la carga en un mapa. Si falta un número importante, lo revisa una persona.",
+    "en": "The driver takes a photo, artificial intelligence fills in the data and dispatch follows the load on a map. If an important number is missing, a person checks it."
+  },
+  "features": [
+    {
+      "es": "Lee documentos desde una foto",
+      "en": "Reads documents from a photo"
+    },
+    {
+      "es": "Mapa de camiones y remolques",
+      "en": "A map of trucks and trailers"
+    },
+    {
+      "es": "App para choferes en Android y iPhone",
+      "en": "A driver app for Android and iPhone"
+    },
+    {
+      "es": "Lista de salida paso a paso",
+      "en": "A step-by-step departure checklist"
+    },
+    {
+      "es": "Chat entre choferes y despacho",
+      "en": "Chat between drivers and dispatch"
+    },
+    {
+      "es": "Ubicación solo durante la carga",
+      "en": "Location only while there is a load"
+    }
+  ],
+  "screen": {
+    "src": "/images/projects/logistics-map.webp",
+    "width": 1350,
+    "height": 756,
+    "alt": {
+      "es": "Panel de despacho con un mapa de camiones",
+      "en": "Dispatch dashboard with a map of trucks"
+    }
+  },
+  "phone": {
+    "src": "/images/projects/logistics-phone.webp",
+    "width": 540,
+    "height": 1096,
+    "alt": {
+      "es": "App para choferes",
+      "en": "Driver app"
+    }
+  },
+  "video": {
+    "src": "/videos/coreva-logistics.mp4",
+    "poster": "/videos/coreva-logistics.webp",
+    "width": 1202,
+    "height": 672
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/logistics-map.webp",
+      "width": 1350,
+      "height": 756,
+      "alt": {
+        "es": "Panel de despacho con un mapa",
+        "en": "Dispatch dashboard with a map"
+      },
+      "caption": {
+        "es": "Cada camión y remolque en un mapa",
+        "en": "Every truck and trailer on one map"
+      }
+    },
+    {
+      "src": "/images/projects/logistics-trailers.webp",
+      "width": 1350,
+      "height": 823,
+      "alt": {
+        "es": "Control de remolques",
+        "en": "Trailer tracker"
+      },
+      "caption": {
+        "es": "Qué está en la planta, en el patio o en camino",
+        "en": "What is at the plant, in the yard or on the road"
+      }
+    }
+  ],
+  "stack": [
+    "React",
+    "React Native",
+    "Expo",
+    "Node.js",
+    "Express",
+    "Supabase",
+    "PostgreSQL",
+    "Amazon Textract",
+    "Claude"
+  ],
+  "links": [],
+  "note": {
+    "es": "Los choferes y las cargas de las imágenes son de ejemplo.",
+    "en": "The drivers and loads in the pictures are samples."
+  }
+}

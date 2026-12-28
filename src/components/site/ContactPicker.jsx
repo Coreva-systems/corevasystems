@@ -6,7 +6,6 @@ import { trackContactPixel } from "@/lib/metapixel";
 import { translator } from "@/lib/translator";
 import { CONTACT_EMAIL, WHATSAPP_NUMBER, messageUrl } from "@/lib/whatsapp";
 import { Button } from "@/components/site/Button";
-import { color, type, wrap } from "@/components/site/styles";
 
 // Each need: the button, then how it reads inside the message.
 const NEEDS = [
@@ -55,13 +54,10 @@ export default function ContactPicker({ lang, heading: Heading = "h2" }) {
     wants
   );
   const message = wants.length
-    ? L(
-        `Hola, Carlos. Me interesa ${list}.`,
-        `Hi Carlos. I’m interested in ${list}.`
-      )
+    ? L(`Hola. Me interesa ${list}.`, `Hi. I’m interested in ${list}.`)
     : L(
-        "Hola, Carlos. Todavía no sé qué necesito. ¿Me ayuda a ver por dónde empezar?",
-        "Hi Carlos. I’m not sure what I need yet. Can you help me see where to start?"
+        "Hola. Todavía no sé qué necesito. ¿Me ayudan a ver por dónde empezar?",
+        "Hi. I’m not sure what I need yet. Can you help me see where to start?"
       );
 
   const options = [
@@ -70,41 +66,21 @@ export default function ContactPicker({ lang, heading: Heading = "h2" }) {
   ];
 
   return (
-    <section
-      style={{
-        ...wrap,
-        paddingTop: "clamp(48px, 6vw, 88px)",
-        paddingBottom: "clamp(48px, 6vw, 88px)",
-      }}
-    >
-      <Heading style={type.h1}>
+    <section className="wrap section">
+      <Heading className="h1">
         {L("¿Qué necesita su negocio?", "What does your business need?")}
       </Heading>
-      <p style={{ margin: "20px 0 0", fontSize: "21px", maxWidth: "32em" }}>
+      <p className="lead">
         {L(
-          "Toque lo que le interesa y le escribo el mensaje.",
-          "Tap what interests you and I’ll write the message."
+          "Toque lo que le interesa y le escribimos el mensaje.",
+          "Tap what interests you and we’ll write the message."
         )}
       </p>
-      <div
-        style={{
-          marginTop: "36px",
-          display: "flex",
-          flexWrap: "wrap",
-          alignItems: "flex-start",
-          gap: "36px 64px",
-        }}
-      >
+      <div className="split contact">
         <div
           role="group"
           aria-label={L("Qué necesita", "What you need")}
-          style={{
-            flex: "1.2 1 420px",
-            minWidth: 0,
-            display: "flex",
-            flexWrap: "wrap",
-            gap: "12px",
-          }}
+          className="split-main chips"
         >
           {options.map((label, i) => (
             <button
@@ -112,71 +88,29 @@ export default function ContactPicker({ lang, heading: Heading = "h2" }) {
               type="button"
               aria-pressed={picks.includes(i)}
               onClick={() => toggle(i)}
-              style={{
-                minHeight: "56px",
-                padding: "0 22px",
-                border: `3px solid ${color.ink}`,
-                background: picks.includes(i) ? color.yellow : "#FFFFFF",
-                color: color.ink,
-                font: "inherit",
-                fontSize: "20px",
-                fontWeight: 600,
-                cursor: "pointer",
-                transition: "background .2s",
-              }}
             >
               {L(...label)}
             </button>
           ))}
         </div>
-        <div style={{ flex: "1 1 340px", minWidth: 0 }}>
-          <div
-            style={{
-              background: "#C9F2D9",
-              borderRadius: "22px 22px 4px 22px",
-              padding: "22px 24px",
-              fontSize: "21px",
-              lineHeight: 1.45,
-            }}
-          >
-            <p aria-live="polite" style={{ margin: 0, minHeight: "4.4em" }}>
-              {message}
-            </p>
-          </div>
+        <div className="split-side">
+          <p aria-live="polite" className="message">
+            {message}
+          </p>
           <div
             onClick={(e) => {
               if (!e.target.closest("a")) return;
               trackContactConversion();
               trackContactPixel();
             }}
-            style={{
-              marginTop: "22px",
-              display: "flex",
-              flexWrap: "wrap",
-              alignItems: "center",
-              gap: "12px 28px",
-            }}
+            className="actions"
           >
-            <Button
-              href={messageUrl(message, "Coreva Systems")}
-              style={{ minHeight: "60px", fontSize: "20px" }}
-            >
+            <Button href={messageUrl(message, "Coreva Systems")}>
               {WHATSAPP_NUMBER
                 ? L("Enviar por WhatsApp", "Send on WhatsApp")
                 : L("Enviar por correo", "Send by email")}
             </Button>
-            <a
-              href={`mailto:${CONTACT_EMAIL}`}
-              style={{
-                display: "inline-flex",
-                alignItems: "center",
-                minHeight: "44px",
-                fontSize: "19px",
-                fontWeight: 500,
-                textDecoration: "underline",
-                textUnderlineOffset: "5px",
-              }}
-            >
+            <a href={`mailto:${CONTACT_EMAIL}`} className="text-link">
               {CONTACT_EMAIL}
             </a>
           </div>

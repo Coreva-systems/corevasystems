@@ -9,8 +9,6 @@ export const SERVICES = [
       "Para que lo encuentren y le escriban.",
       "So people find you and message you.",
     ],
-    color: "#1F6FB2",
-    ink: "#FFFFFF",
     points: [
       ["Pensada primero para el teléfono", "Designed for phones first"],
       [
@@ -23,7 +21,7 @@ export const SERVICES = [
       "Mire una: Clínica Arias, en línea desde 2024.",
       "See one: Clínica Arias, live since 2024.",
     ],
-    href: "/projects",
+    href: "/projects/clinica-arias",
   },
   {
     title: ["Tiendas en línea", "Online stores"],
@@ -31,8 +29,6 @@ export const SERVICES = [
       "Catálogo, pagos y pedidos en un solo lugar.",
       "Catalog, payments and orders in one place.",
     ],
-    color: "#E8557F",
-    ink: "#16142E",
     points: [
       [
         "Sus productos con fotos y precios",
@@ -49,8 +45,6 @@ export const SERVICES = [
   {
     title: ["Apps para el teléfono", "Mobile apps"],
     summary: ["Para Android y iPhone.", "For Android and iPhone."],
-    color: "#2FA88D",
-    ink: "#16142E",
     points: [
       [
         "Una sola app para los dos teléfonos",
@@ -63,9 +57,10 @@ export const SERVICES = [
       ["Conectada con su sistema", "Connected to your system"],
     ],
     proof: [
-      "Ya hice un prototipo para choferes: ven su carga y mandan fotos de los papeles.",
-      "I’ve built a prototype for drivers: they see their load and send photos of the paperwork.",
+      "Mire Coreva Logistics: una app donde los choferes ven su carga y mandan fotos de los papeles.",
+      "See Coreva Logistics: an app where drivers see their load and send photos of the paperwork.",
     ],
+    href: "/projects/coreva-logistics",
   },
   {
     title: ["Software a la medida", "Custom software"],
@@ -73,16 +68,14 @@ export const SERVICES = [
       "Un sistema hecho para la forma en que usted trabaja.",
       "Built around the way you work.",
     ],
-    color: "#FFC02E",
-    ink: "#16142E",
     points: [
-      ["Primero veo cómo trabaja hoy", "First I look at how you work today"],
+      ["Primero vemos cómo trabaja hoy", "First we look at how you work today"],
       ["Cada persona ve solo lo suyo", "Each person sees only their part"],
       ["Reportes que se entienden", "Reports that make sense"],
     ],
     proof: [
-      "Así estoy construyendo CuidaCloud para las clínicas.",
-      "This is how I’m building CuidaCloud for clinics.",
+      "Así construimos CuidaCloud para las clínicas.",
+      "This is how we’re building CuidaCloud for clinics.",
     ],
     href: "/projects/cuidacloud",
   },
@@ -92,17 +85,16 @@ export const SERVICES = [
       "Respuestas, recordatorios y tareas que se hacen solas.",
       "Replies, reminders and tasks that run on their own.",
     ],
-    color: "#FF5B3E",
-    ink: "#0D0D0D",
     points: [
       ["Contesta las preguntas de siempre", "Answers the usual questions"],
       ["Lee documentos y fotos", "Reads documents and photos"],
       ["Lo importante lo revisa una persona", "A person checks what matters"],
     ],
     proof: [
-      "Mi prototipo lee la foto de un papel de carga y llena los datos.",
-      "My prototype reads a photo of a freight document and fills in the data.",
+      "Coreva Logistics lee la foto de un papel de carga y llena los datos.",
+      "Coreva Logistics reads a photo of a freight document and fills in the data.",
     ],
+    href: "/projects/coreva-logistics",
   },
   {
     title: ["Nube y mantenimiento", "Cloud and maintenance"],
@@ -110,16 +102,14 @@ export const SERVICES = [
       "Su sistema en línea, con respaldo y al día.",
       "Your system online, backed up and up to date.",
     ],
-    color: "#CBB8FF",
-    ink: "#16142E",
     points: [
       ["Dominio, correo y publicación", "Domain, email and going live"],
       ["Copias de respaldo", "Backups"],
       ["Aviso si algo falla", "Alerts if something breaks"],
     ],
     proof: [
-      "Estoy certificado en la nube de Amazon.",
-      "I’m certified in Amazon’s cloud.",
+      "Nuestro fundador está certificado en la nube de Amazon.",
+      "Our founder is certified in Amazon’s cloud.",
     ],
     href: "/company",
   },
@@ -136,8 +126,6 @@ export const SOLUTIONS = [
       "Hoy le escriben «¿qué hay?» y usted contesta lo mismo cien veces.",
       "Today people ask “what do you have?” and you answer the same thing a hundred times.",
     ],
-    color: "#2FA88D",
-    ink: "#16142E",
     points: [
       [
         "El cliente ve el menú y arma su orden",
@@ -150,9 +138,10 @@ export const SOLUTIONS = [
       ["Usted solo confirma", "You just confirm"],
     ],
     proof: [
-      "Así lo diseñé para una pupusería.",
-      "I designed it this way for a pupusería.",
+      "Lo estamos construyendo para Takiros, en Ahuachapán.",
+      "We’re building this for Takiros, in Ahuachapán.",
     ],
+    href: "/projects/takiros",
   },
   {
     title: ["Llenar la agenda de citas", "Fill your calendar"],
@@ -164,8 +153,6 @@ export const SOLUTIONS = [
       "Hoy las citas viven en un cuaderno y en el teléfono de alguien.",
       "Today appointments live in a notebook and on someone’s phone.",
     ],
-    color: "#1F6FB2",
-    ink: "#FFFFFF",
     points: [
       ["El cliente escoge día y hora", "Customers pick the day and time"],
       ["No se repiten horas", "No double bookings"],
@@ -184,8 +171,6 @@ export const SOLUTIONS = [
       "Hoy cierra el día sin saber bien cuánto vendió ni qué falta.",
       "Today you close without really knowing what you sold or what’s missing.",
     ],
-    color: "#FFC02E",
-    ink: "#16142E",
     points: [
       [
         "Cobrar desde el teléfono o la compu",
@@ -210,8 +195,6 @@ export const SOLUTIONS = [
       "Hoy buscan la carpeta mientras el paciente espera.",
       "Today someone looks for the folder while the patient waits.",
     ],
-    color: "#CBB8FF",
-    ink: "#16142E",
     points: [
       ["El historial en una pantalla", "The history on one screen"],
       [
@@ -236,16 +219,14 @@ export const SOLUTIONS = [
       "Hoy el cliente llama tres veces para preguntar por su comida.",
       "Today the customer calls three times to ask about their food.",
     ],
-    color: "#E8557F",
-    ink: "#16142E",
     points: [
       ["El repartidor escanea al salir", "The driver scans on the way out"],
       ["El cliente recibe un enlace", "The customer gets a link"],
       ["Se apaga al entregar", "It turns off on delivery"],
     ],
     proof: [
-      "Es una idea en diseño. Busco negocios para probarla.",
-      "This idea is in design. I’m looking for businesses to test it.",
+      "Es una idea en diseño. Buscamos negocios para probarla.",
+      "This idea is in design. We’re looking for businesses to test it.",
     ],
   },
   {
@@ -258,8 +239,6 @@ export const SOLUTIONS = [
       "De nada sirve un sistema si nadie lo sabe usar.",
       "A system is no use if nobody knows how to use it.",
     ],
-    color: "#FF5B3E",
-    ink: "#0D0D0D",
     points: [
       ["Clases en español, desde cero", "Classes in Spanish, from zero"],
       ["Computación, internet e IA", "Computers, internet and AI"],
@@ -280,8 +259,6 @@ export const INDUSTRIES = [
       "Citas, expedientes y recordatorios.",
       "Appointments, records and reminders.",
     ],
-    color: "#1F6FB2",
-    ink: "#FFFFFF",
     points: [
       ["Página con servicios y doctores", "A site with services and doctors"],
       ["Citas en línea a cualquier hora", "Online booking at any hour"],
@@ -299,8 +276,6 @@ export const INDUSTRIES = [
   {
     title: ["Restaurantes y pupuserías", "Restaurants and pupuserías"],
     summary: ["Menú, pedidos y entregas.", "Menu, orders and deliveries."],
-    color: "#F4A266",
-    ink: "#16142E",
     points: [
       ["Menú con código QR", "A menu with a QR code"],
       ["Pedidos para llevar o a domicilio", "Orders for pickup or delivery"],
@@ -315,8 +290,6 @@ export const INDUSTRIES = [
   {
     title: ["Tiendas y comercios", "Shops and retail"],
     summary: ["Ventas, inventario y catálogo.", "Sales, stock and catalog."],
-    color: "#E8557F",
-    ink: "#16142E",
     points: [
       ["Catálogo para mandar por WhatsApp", "A catalog to share on WhatsApp"],
       ["Saber qué se vende y qué no", "Know what sells and what doesn’t"],
@@ -337,16 +310,14 @@ export const INDUSTRIES = [
       "Miles de productos, bien contados.",
       "Thousands of products, properly counted.",
     ],
-    color: "#FFC02E",
-    ink: "#16142E",
     points: [
       ["Buscar un producto en segundos", "Find a product in seconds"],
       ["Aviso cuando algo se acaba", "An alert when something runs out"],
       ["Cotizaciones por WhatsApp", "Quotes on WhatsApp"],
     ],
     proof: [
-      "El ferretero ya es parte de los cheros.",
-      "The hardware store owner is already one of the cheros.",
+      "Cheros POS se está diseñando también para ferreterías.",
+      "Cheros POS is being designed for hardware stores too.",
     ],
     href: "/projects/cheros",
   },
@@ -356,16 +327,14 @@ export const INDUSTRIES = [
       "Cotizaciones y seguimiento de trabajos.",
       "Quotes and job tracking.",
     ],
-    color: "#2FA88D",
-    ink: "#16142E",
     points: [
       ["Página con fotos de sus trabajos", "A site with photos of your work"],
       ["Cotizaciones ordenadas", "Organized quotes"],
       ["Cada trabajo con su avance", "Progress for each job"],
     ],
     proof: [
-      "Cuénteme cómo lo lleva hoy y vemos por dónde empezar.",
-      "Tell me how you handle it today and we’ll see where to start.",
+      "Cuéntenos cómo lo lleva hoy y vemos por dónde empezar.",
+      "Tell us how you handle it today and we’ll see where to start.",
     ],
   },
   {
@@ -374,17 +343,15 @@ export const INDUSTRIES = [
       "Inscripciones, clases y pagos.",
       "Enrollment, classes and payments.",
     ],
-    color: "#FF5B3E",
-    ink: "#0D0D0D",
     points: [
       ["Inscripción en línea", "Online enrollment"],
       ["Lista de espera por curso", "A waiting list per course"],
       ["Avisos a los papás por WhatsApp", "WhatsApp notices for parents"],
     ],
     proof: [
-      "Lo primero que construí así fue la lista de espera de Tagi Academy.",
-      "The first thing I built this way was Tagi Academy’s waiting list.",
+      "Así construimos la lista de espera de Tagi Academy.",
+      "We built Tagi Academy’s waiting list this way.",
     ],
-    href: "/academy",
+    href: "/projects/tagi-academy",
   },
 ];
