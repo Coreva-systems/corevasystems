@@ -1,0 +1,168 @@
+{
+  "slug": "cuidacloud",
+  "order": 4,
+  "featured": true,
+  "repo": "cuidacloud-demos",
+  "status": "building",
+  "color": "#DFE4F7",
+  "name": "CuidaCloud",
+  "kind": {
+    "es": "Sistema para clínicas",
+    "en": "Clinic software"
+  },
+  "client": {
+    "es": "Producto propio",
+    "en": "Our own product"
+  },
+  "year": "2026",
+  "headline": {
+    "es": "La clínica sin carpetas de papel",
+    "en": "The clinic without paper folders"
+  },
+  "summary": {
+    "es": "CuidaCloud reúne la agenda, los expedientes, los pagos y el portal del paciente para clínicas médicas y dentales.",
+    "en": "CuidaCloud brings together the schedule, records, payments and patient portal for medical and dental clinics."
+  },
+  "problem": {
+    "es": "Muchas clínicas de El Salvador guardan los expedientes en papel y dan las citas por teléfono o WhatsApp.",
+    "en": "Many clinics in El Salvador keep records on paper and book appointments by phone or WhatsApp."
+  },
+  "solution": {
+    "es": "Cada clínica tendrá su página, su portal y su panel de trabajo. Una cita irá del primer mensaje al pago sin que nadie la copie a mano.",
+    "en": "Each clinic will have its own website, portal and work panel. An appointment will go from the first message to the payment without anyone copying it by hand."
+  },
+  "features": [
+    {
+      "es": "Citas en línea a cualquier hora",
+      "en": "Online booking at any hour"
+    },
+    {
+      "es": "Agenda de cada médico, por día y por semana",
+      "en": "Every doctor’s schedule, by day and by week"
+    },
+    {
+      "es": "Expedientes en pantalla",
+      "en": "Records on screen"
+    },
+    {
+      "es": "Portal del paciente y su familia",
+      "en": "A portal for patients and their families"
+    },
+    {
+      "es": "Odontograma en 3D para dentistas",
+      "en": "A 3D tooth chart for dentists"
+    },
+    {
+      "es": "Recordatorios por WhatsApp",
+      "en": "WhatsApp reminders"
+    }
+  ],
+  "screen": {
+    "src": "/images/projects/cuidacloud-schedule.webp",
+    "width": 1350,
+    "height": 844,
+    "alt": {
+      "es": "Agenda de CuidaCloud con tres médicos y la lista de espera",
+      "en": "CuidaCloud schedule with three doctors and the waitlist"
+    }
+  },
+  "phone": {
+    "src": "/images/projects/cuidacloud-phone.webp",
+    "width": 390,
+    "height": 798,
+    "alt": {
+      "es": "Portal del paciente en un teléfono",
+      "en": "Patient portal on a phone"
+    }
+  },
+  "video": {
+    "src": "/videos/cuidacloud.mp4",
+    "poster": "/videos/cuidacloud.webp",
+    "width": 1134,
+    "height": 708
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/cuidacloud-schedule.webp",
+      "width": 1350,
+      "height": 844,
+      "alt": {
+        "es": "Agenda con tres médicos y la lista de espera",
+        "en": "Schedule with three doctors and the waitlist"
+      },
+      "caption": {
+        "es": "La agenda de la recepción",
+        "en": "The front desk schedule"
+      }
+    },
+    {
+      "src": "/images/projects/cuidacloud-teeth.webp",
+      "width": 1350,
+      "height": 844,
+      "alt": {
+        "es": "Odontograma en 3D",
+        "en": "3D tooth chart"
+      },
+      "caption": {
+        "es": "Odontograma en 3D: azul es lo hecho y rojo lo que falta",
+        "en": "3D tooth chart: blue is done, red is left to do"
+      }
+    },
+    {
+      "src": "/images/projects/cuidacloud-portal.webp",
+      "width": 1350,
+      "height": 844,
+      "alt": {
+        "es": "Portal del paciente con la próxima cita",
+        "en": "Patient portal with the next appointment"
+      },
+      "caption": {
+        "es": "Un adulto maneja las citas de toda la familia",
+        "en": "One adult manages the whole family’s appointments"
+      }
+    },
+    {
+      "src": "/images/projects/cuidacloud-booking.webp",
+      "width": 1350,
+      "height": 844,
+      "alt": {
+        "es": "Primer paso para agendar, con servicios y precios",
+        "en": "First booking step, with services and prices"
+      },
+      "caption": {
+        "es": "El paciente agenda en cuatro pasos",
+        "en": "Patients book in four steps"
+      }
+    }
+  ],
+  "stack": [
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Three.js",
+    "Vitest",
+    "Playwright",
+    "GitHub Actions",
+    "Vercel"
+  ],
+  "links": [
+    {
+      "label": {
+        "es": "Probar la demo médica",
+        "en": "Try the medical demo"
+      },
+      "href": "https://brisalma.cuidacloud.com"
+    },
+    {
+      "label": {
+        "es": "Probar la demo dental",
+        "en": "Try the dental demo"
+      },
+      "href": "https://brisalmadental.cuidacloud.com"
+    }
+  ],
+  "note": {
+    "es": "Las clínicas de las demos son ficticias y usan datos de ejemplo.",
+    "en": "The demo clinics are fictional and use sample data."
+  }
+}

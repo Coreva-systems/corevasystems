@@ -1,3 +1,5 @@
+import { getProjects } from "@/lib/projects";
+
 const BASE_URL = "https://www.corevasystems.com";
 
 const LOCALES = ["en", "es"];
@@ -9,8 +11,6 @@ const ROUTES = [
   "/solutions",
   "/industries",
   "/projects",
-  "/projects/cheros",
-  "/projects/cuidacloud",
   "/academy",
   "/company",
   "/contact",
@@ -25,10 +25,11 @@ function languageAlternates(path) {
   );
 }
 
-export default function sitemap() {
+export default async function sitemap() {
   const now = new Date();
+  const projects = (await getProjects()).map(({ slug }) => `/projects/${slug}`);
 
-  return ROUTES.flatMap((path) =>
+  return [...ROUTES, ...projects].flatMap((path) =>
     LOCALES.map((locale) => ({
       url: `${BASE_URL}/${locale}${path}`,
       lastModified: now,

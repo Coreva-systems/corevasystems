@@ -3,7 +3,6 @@ import { isValidLocale } from "@/lib/locales";
 import BookEmbed from "@/components/BookEmbed";
 import PageHead from "@/components/site/PageHead";
 import Shell from "@/components/site/Shell";
-import { wrap } from "@/components/site/styles";
 
 const BASE_URL = "https://www.corevasystems.com";
 
@@ -11,10 +10,7 @@ export async function generateMetadata({ params }) {
   const { lang } = await params;
   if (!isValidLocale(lang)) return {};
 
-  const title =
-    lang === "es"
-      ? "Agenda tu llamada"
-      : "Schedule Your Call";
+  const title = lang === "es" ? "Agenda tu llamada" : "Schedule Your Call";
   const description =
     lang === "es"
       ? "Agenda una sesión estratégica gratuita con Coreva Systems para hablar sobre IA, sitios web y automatización para tu negocio."
@@ -43,8 +39,10 @@ export default async function BookPage({ params }) {
 
   return (
     <Shell lang={lang}>
-      <PageHead title={lang === "es" ? "Agende su llamada" : "Book your call"} />
-      <div style={{ ...wrap, paddingBottom: "clamp(64px, 8vw, 112px)" }}>
+      <PageHead
+        title={lang === "es" ? "Agende su llamada" : "Book your call"}
+      />
+      <div className="wrap project-list">
         <BookEmbed lang={lang} />
       </div>
     </Shell>

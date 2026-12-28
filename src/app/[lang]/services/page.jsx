@@ -14,17 +14,16 @@ const { generateMetadata, render } = createPage({
 export { generateMetadata };
 export const generateStaticParams = () => LOCALES.map((lang) => ({ lang }));
 
-export default render(function Services({ lang, L }) {
+export default render(async function Services({ lang, L }) {
   return (
     <OfferPage
       lang={lang}
       page="services"
-      title={L("Lo que puedo construir", "What I can build")}
+      title={L("Lo que hacemos", "What we do")}
       intro={L(
-        "Seis formas de trabajar juntos. Escoja una y entre al local.",
-        "Six ways to work together. Pick one and step in."
+        "Seis formas de trabajar juntos, desde una página sencilla hasta un sistema completo.",
+        "Six ways to work together, from a simple website to a complete system."
       )}
-      background="#CBB8FF"
     />
   );
 });

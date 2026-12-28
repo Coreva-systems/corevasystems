@@ -14,17 +14,16 @@ const { generateMetadata, render } = createPage({
 export { generateMetadata };
 export const generateStaticParams = () => LOCALES.map((lang) => ({ lang }));
 
-export default render(function Solutions({ lang, L }) {
+export default render(async function Solutions({ lang, L }) {
   return (
     <OfferPage
       lang={lang}
       page="solutions"
       title={L("¿Qué quiere resolver?", "What do you want to solve?")}
       intro={L(
-        "No hace falta saber de tecnología. Busque el problema y le digo cómo se arregla.",
-        "You don’t need to know about technology. Find the problem and I’ll tell you how to fix it."
+        "No hace falta saber de tecnología. Busque el problema y le decimos cómo se arregla.",
+        "You don’t need to know about technology. Find the problem and we’ll tell you how to fix it."
       )}
-      background="#BFE8DC"
     />
   );
 });

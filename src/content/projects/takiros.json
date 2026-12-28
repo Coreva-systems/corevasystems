@@ -1,0 +1,50 @@
+{
+  "slug": "takiros",
+  "order": 3,
+  "featured": true,
+  "status": "soon",
+  "color": "#EDE6E3",
+  "name": "Takiros",
+  "kind": {
+    "es": "Página web y pedidos",
+    "en": "Website and ordering"
+  },
+  "client": {
+    "es": "Takiros, Ahuachapán",
+    "en": "Takiros, Ahuachapán"
+  },
+  "year": "2026",
+  "headline": {
+    "es": "Pedidos directos para un restaurante de Ahuachapán",
+    "en": "Direct orders for a restaurant in Ahuachapán"
+  },
+  "summary": {
+    "es": "Muy pronto empezamos la página de Takiros Drinks and Snacks, un restaurante de snacks mexicanos.",
+    "en": "Soon we’ll start on the website for Takiros Drinks and Snacks, a Mexican snack restaurant."
+  },
+  "problem": {
+    "es": "Hoy toman los pedidos a mano, por teléfono y WhatsApp, y el cliente no sabe por dónde va su comida.",
+    "en": "Today they take orders by hand, by phone and WhatsApp, and customers don’t know where their food is."
+  },
+  "solution": {
+    "es": "El cliente verá el menú en su teléfono, pedirá directo al restaurante y seguirá el estado de su pedido.",
+    "en": "Customers will see the menu on their phone, order straight from the restaurant and follow their order."
+  },
+  "features": [
+    {
+      "es": "Menú con código QR",
+      "en": "A menu with a QR code"
+    },
+    {
+      "es": "Pedidos directos al restaurante",
+      "en": "Orders straight to the restaurant"
+    },
+    {
+      "es": "Estado de cada pedido",
+      "en": "The status of each order"
+    }
+  ],
+  "gallery": [],
+  "stack": [],
+  "links": []
+}

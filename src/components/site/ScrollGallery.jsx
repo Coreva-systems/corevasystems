@@ -11,24 +11,13 @@ const SWIPE_PX = 40;
 
 const clamp = (n, min, max) => Math.max(min, Math.min(max, n));
 
-function Arrow({ label, onClick, background, color, d }) {
+function Arrow({ label, onClick, d }) {
   return (
     <button
       type="button"
       aria-label={label}
       onClick={onClick}
-      style={{
-        width: "52px",
-        height: "52px",
-        borderRadius: "50%",
-        border: 0,
-        background,
-        color,
-        display: "grid",
-        placeItems: "center",
-        cursor: "pointer",
-        padding: 0,
-      }}
+      className="arrow"
     >
       <svg
         aria-hidden="true"
@@ -72,14 +61,7 @@ function Picture({ item }) {
 // Scrolling down the page moves the pictures sideways; after the last one the
 // page goes on. The arrows and a swipe work too, and a button skips the rest.
 // People who prefer less motion get a plain row they can swipe.
-export default function ScrollGallery({
-  lang,
-  title,
-  label,
-  items,
-  buttonColor,
-  arrowColor,
-}) {
+export default function ScrollGallery({ lang, title, label, items }) {
   const L = translator(lang);
   const root = useRef(null);
   const stage = useRef(null);
@@ -140,13 +122,6 @@ export default function ScrollGallery({
     window.scrollTo({ top: start + (i / last) * length, behavior: "smooth" });
   };
 
-  // A link reached with the keyboard may be off to the side.
-  const reveal = (i) => {
-    if (!isPinned() || i === index) return;
-    view.current.scrollLeft = 0;
-    goTo(i);
-  };
-
   const move = (direction) => {
     if (isPinned()) {
       goTo(clamp(index + direction, 0, last));
@@ -177,29 +152,16 @@ export default function ScrollGallery({
     <div ref={root} className="gallery" style={{ "--steps": last }}>
       <div ref={stage} className="gallery-stage">
         <div className="gallery-bar">
-          <h3
-            style={{
-              margin: 0,
-              fontSize: "26px",
-              lineHeight: 1.2,
-              fontWeight: 700,
-            }}
-          >
-            {title}
-          </h3>
+          <h2 className="h2">{title}</h2>
           <div style={{ display: "flex", gap: "10px" }}>
             <Arrow
               label={L("Foto anterior", "Previous picture")}
               onClick={() => move(-1)}
-              background={buttonColor}
-              color={arrowColor}
               d="M15 5l-7 7 7 7"
             />
             <Arrow
               label={L("Foto siguiente", "Next picture")}
               onClick={() => move(1)}
-              background={buttonColor}
-              color={arrowColor}
               d="M9 5l7 7-7 7"
             />
           </div>
@@ -213,34 +175,10 @@ export default function ScrollGallery({
           onTouchEnd={onTouchEnd}
         >
           <ul ref={track} className="gallery-track">
-            {items.map((item, i) => (
+            {items.map((item) => (
               <li key={item.src}>
-                {item.href ? (
-                  <a href={item.href} tabIndex={-1} aria-hidden="true">
-                    <Picture item={item} />
-                  </a>
-                ) : (
-                  <Picture item={item} />
-                )}
-                <p
-                  style={{
-                    margin: "14px 0 0",
-                    fontSize: "19px",
-                    fontWeight: 600,
-                  }}
-                >
-                  {item.caption}
-                </p>
-                {item.href && (
-                  <a
-                    href={item.href}
-                    aria-label={`${item.action}: ${item.caption}`}
-                    className="gallery-link"
-                    onFocus={() => reveal(i)}
-                  >
-                    {item.action}
-                  </a>
-                )}
+                <Picture item={item} />
+                <p>{item.caption}</p>
               </li>
             ))}
           </ul>

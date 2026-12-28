@@ -1,0 +1,129 @@
+{
+  "slug": "cheros",
+  "order": 2,
+  "featured": true,
+  "repo": "cheros-web",
+  "status": "building",
+  "color": "#ECE9E1",
+  "name": "Cheros POS",
+  "kind": {
+    "es": "Punto de venta",
+    "en": "Point of sale"
+  },
+  "client": {
+    "es": "Producto propio",
+    "en": "Our own product"
+  },
+  "year": "2026",
+  "headline": {
+    "es": "Vender, cobrar y llevar el inventario en una sola pantalla",
+    "en": "Sell, take payments and track stock on one screen"
+  },
+  "summary": {
+    "es": "Cheros POS es el punto de venta que estamos creando para restaurantes, tiendas y ferreterías de El Salvador.",
+    "en": "Cheros POS is the point of sale we’re creating for restaurants, shops and hardware stores in El Salvador."
+  },
+  "problem": {
+    "es": "Los negocios pequeños reciben pedidos por WhatsApp, en el mostrador y por apps de entrega, y nada queda en un solo lugar.",
+    "en": "Small businesses take orders on WhatsApp, at the counter and through delivery apps, and none of it ends up in one place."
+  },
+  "solution": {
+    "es": "Cheros junta todo. La caja cobra, la cocina ve la orden, el inventario baja con cada venta y el dueño ve el día desde su celular.",
+    "en": "Cheros brings it together. The register takes the payment, the kitchen sees the order, stock goes down with each sale and the owner follows the day from a phone."
+  },
+  "features": [
+    {
+      "es": "Caja con efectivo, tarjeta y transferencia",
+      "en": "Register with cash, card and bank transfer"
+    },
+    {
+      "es": "Pedidos de mesa, para llevar y a domicilio",
+      "en": "Table, takeout and delivery orders"
+    },
+    {
+      "es": "Pantalla para la cocina",
+      "en": "A kitchen screen"
+    },
+    {
+      "es": "Inventario que baja con cada venta",
+      "en": "Stock that goes down with each sale"
+    },
+    {
+      "es": "Tienda en línea con el nombre del negocio",
+      "en": "An online store with the business’s name"
+    },
+    {
+      "es": "Las ventas del día en el celular del dueño",
+      "en": "The day’s sales on the owner’s phone"
+    }
+  ],
+  "screen": {
+    "src": "/images/projects/cheros-register.webp",
+    "width": 1350,
+    "height": 844,
+    "alt": {
+      "es": "Caja de Cheros con un pedido de $10.25",
+      "en": "Cheros register with an order for $10.25"
+    }
+  },
+  "phone": {
+    "src": "/images/projects/cheros-phone.webp",
+    "width": 585,
+    "height": 1266,
+    "alt": {
+      "es": "La caja de Cheros en un teléfono",
+      "en": "The Cheros register on a phone"
+    }
+  },
+  "gallery": [
+    {
+      "src": "/images/projects/cheros-register.webp",
+      "width": 1350,
+      "height": 844,
+      "alt": {
+        "es": "Caja de Cheros con un pedido de $10.25",
+        "en": "Cheros register with an order for $10.25"
+      },
+      "caption": {
+        "es": "La caja, con datos de ejemplo",
+        "en": "The register, with sample data"
+      }
+    },
+    {
+      "src": "/images/projects/cheros-store.webp",
+      "width": 1350,
+      "height": 844,
+      "alt": {
+        "es": "Tienda en línea de ejemplo hecha con Cheros",
+        "en": "Sample online store made with Cheros"
+      },
+      "caption": {
+        "es": "Cada negocio con su propia tienda",
+        "en": "Every business with its own store"
+      }
+    },
+    {
+      "src": "/images/projects/cheros-home.webp",
+      "width": 1350,
+      "height": 844,
+      "alt": {
+        "es": "Inicio de cherospos.com",
+        "en": "cherospos.com home page"
+      },
+      "caption": {
+        "es": "La página de Cheros, en línea",
+        "en": "The Cheros website, live now"
+      }
+    }
+  ],
+  "stack": [],
+  "links": [
+    {
+      "label": {
+        "es": "Visitar cherospos.com",
+        "en": "Visit cherospos.com"
+      },
+      "href": "https://www.cherospos.com"
+    }
+  ]
+}

@@ -8,20 +8,19 @@ const { generateMetadata, render } = createPage({
   path: "/contact",
   title: ["Contacto", "Contact"],
   description: [
-    "Cuénteme qué necesita su negocio y le digo por dónde empezar.",
-    "Tell me what your business needs and I’ll tell you where to start.",
+    "Cuéntenos qué necesita su negocio y le decimos por dónde empezar.",
+    "Tell us what your business needs and we’ll tell you where to start.",
   ],
 });
 
 export { generateMetadata };
 export const generateStaticParams = () => LOCALES.map((lang) => ({ lang }));
 
-export default render(function Contact({ lang, L }) {
+export default render(async function Contact({ lang, L }) {
   return (
     <Shell lang={lang}>
       <ContactPicker lang={lang} heading="h1" />
       <Faq lang={lang} />
-      <div style={{ height: "clamp(64px, 8vw, 120px)" }} />
     </Shell>
   );
 });

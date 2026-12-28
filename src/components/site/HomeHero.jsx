@@ -1,72 +1,46 @@
-import { MessageButton } from "@/components/site/Button";
-import Street from "@/components/site/Street";
 import { translator } from "@/lib/translator";
+import { Button, MessageButton } from "@/components/site/Button";
+import CityBlock from "@/components/site/CityBlock";
+import DoorStage from "@/components/site/DoorStage";
 
-export default function HomeHero({ lang }) {
+export default function HomeHero({ lang, projects }) {
   const L = translator(lang);
 
   return (
-    <section id="inicio" style={{ paddingTop: "clamp(40px, 6vw, 84px)" }}>
-      <div
-        style={{
-          maxWidth: "1296px",
-          margin: "0 auto",
-          padding: "0 clamp(20px, 5vw, 72px)",
-          boxSizing: "border-box",
-          display: "flex",
-          flexWrap: "wrap",
-          alignItems: "end",
-          gap: "32px 64px",
-        }}
-      >
-        <h1
-          style={{
-            flex: "999 1 560px",
-            minWidth: 0,
-            margin: 0,
-            fontSize: "clamp(44px, 6.6vw, 92px)",
-            lineHeight: 0.98,
-            fontWeight: 700,
-            letterSpacing: "-0.04em",
-            textWrap: "balance",
-          }}
-        >
-          {L(
-            "Su negocio ya tiene local. Le falta la página.",
-            "Your business has a storefront. Now it needs a website."
-          )}
-        </h1>
-        <div
-          style={{
-            flex: "1 1 320px",
-            minWidth: 0,
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "flex-start",
-            gap: "24px",
-          }}
-        >
-          <p style={{ margin: 0, fontSize: "20px", maxWidth: "34em" }}>
+    <section className="opening">
+      <div className="hero">
+        <div className="hero-text">
+          <h1 className="h1">
             {L(
-              "Hago páginas web y sistemas para negocios de El Salvador y Latinoamérica: clínicas, pupuserías, tiendas. También enseño tecnología a niños y adultos.",
-              "I build websites and software for businesses in El Salvador and Latin America: clinics, pupuserías, shops. I also teach technology to kids and adults."
+              "La puerta de su negocio al mundo digital",
+              "Your business’s door to the digital world"
+            )}
+          </h1>
+          <p className="lead">
+            {L(
+              "Diseñamos y construimos páginas web, sistemas y apps para negocios de El Salvador y Latinoamérica.",
+              "We design and build websites, software and apps for businesses in El Salvador and Latin America."
             )}
           </p>
-          <MessageButton lang={lang} />
+          <div className="actions">
+            <MessageButton lang={lang} />
+            <Button href={`/${lang}/projects`} variant="line">
+              {L("Ver proyectos", "See our work")}
+            </Button>
+          </div>
         </div>
-      </div>
-      <div style={{ marginTop: "clamp(48px, 6vw, 88px)", overflowX: "auto" }}>
-        <Street lang={lang} />
-        <div
-          aria-hidden="true"
-          style={{
-            minWidth: "1320px",
-            height: "20px",
-            background: "#D6D5E0",
-            borderBottom: "10px solid #16142E",
-          }}
+        <DoorStage
+          lang={lang}
+          slides={projects.map(({ slug, name, kind, screen }) => ({
+            slug,
+            name,
+            kind: kind[lang],
+            src: screen?.src,
+            alt: screen?.alt[lang],
+          }))}
         />
       </div>
+      <CityBlock />
     </section>
   );
 }

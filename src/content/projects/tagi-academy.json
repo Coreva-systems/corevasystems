@@ -1,0 +1,86 @@
+{
+  "slug": "tagi-academy",
+  "order": 1,
+  "featured": true,
+  "status": "soon",
+  "color": "#E6E1EE",
+  "name": "Tagi Academy",
+  "kind": {
+    "es": "Escuela en línea",
+    "en": "Online school"
+  },
+  "client": {
+    "es": "Producto propio",
+    "en": "Our own product"
+  },
+  "year": "2026",
+  "headline": {
+    "es": "Programación e inteligencia artificial, en español y desde cero",
+    "en": "Coding and artificial intelligence, in Spanish and from zero"
+  },
+  "summary": {
+    "es": "La escuela de Coreva Systems, para niños y para adultos sin título. Las clases todavía no empiezan y la lista de espera está abierta.",
+    "en": "The Coreva Systems school, for kids and for adults without a degree. Classes haven’t started and the waiting list is open."
+  },
+  "problem": {
+    "es": "Hoy cualquiera le puede pedir una app a la inteligencia artificial, pero saber si quedó bien requiere bases.",
+    "en": "Anyone can ask artificial intelligence for an app now, but knowing whether it came out right takes foundations."
+  },
+  "solution": {
+    "es": "Primero los fundamentos, después programar con IA y al final construir agentes propios. Todo en español.",
+    "en": "Fundamentals first, then coding with AI, and finally building your own agents. All in Spanish."
+  },
+  "features": [
+    {
+      "es": "Lección de prueba en la página",
+      "en": "A trial lesson on the website"
+    },
+    {
+      "es": "Lista de espera por correo o WhatsApp",
+      "en": "Waiting list by email or WhatsApp"
+    },
+    {
+      "es": "Plan de estudios en tres etapas",
+      "en": "A curriculum in three stages"
+    },
+    {
+      "es": "Campamentos para niños, muy pronto",
+      "en": "Camps for kids, coming soon"
+    }
+  ],
+  "screen": {
+    "src": "/images/projects/tagi-academy.webp",
+    "width": 1350,
+    "height": 844,
+    "alt": {
+      "es": "Inicio de Tagi Academy",
+      "en": "Tagi Academy home page"
+    }
+  },
+  "phone": {
+    "src": "/images/projects/tagi-academy-phone.webp",
+    "width": 390,
+    "height": 798,
+    "alt": {
+      "es": "Tagi Academy en un teléfono",
+      "en": "Tagi Academy on a phone"
+    }
+  },
+  "video": {
+    "src": "/videos/tagi-academy.mp4",
+    "poster": "/videos/tagi-academy.webp",
+    "width": 1134,
+    "height": 716
+  },
+  "gallery": [],
+  "stack": ["JavaScript", "Supabase", "PostgreSQL", "Vercel"],
+  "links": [
+    {
+      "label": {
+        "es": "Visitar tagiacademy.com",
+        "en": "Visit tagiacademy.com"
+      },
+      "href": "https://tagiacademy.com"
+    }
+  ]
+}

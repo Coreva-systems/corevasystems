@@ -1,0 +1,94 @@
+{
+  "slug": "clinica-arias",
+  "order": 7,
+  "featured": true,
+  "status": "live",
+  "color": "#DCE7EB",
+  "name": "Clínica Arias",
+  "kind": {
+    "es": "Página web",
+    "en": "Website"
+  },
+  "client": {
+    "es": "Clínica Arias, Atiquizaya",
+    "en": "Clínica Arias, Atiquizaya"
+  },
+  "year": "2024",
+  "headline": {
+    "es": "Una clínica dental que se encuentra y se agenda en línea",
+    "en": "A dental clinic people can find and book online"
+  },
+  "summary": {
+    "es": "La página de una clínica dental de Atiquizaya, El Salvador, en línea desde 2024.",
+    "en": "The website of a dental clinic in Atiquizaya, El Salvador, live since 2024."
+  },
+  "problem": {
+    "es": "La clínica necesitaba un lugar donde los pacientes vieran sus servicios, la encontraran en el mapa y agendaran sin llamar.",
+    "en": "The clinic needed a place where patients could see its services, find it on the map and book without calling."
+  },
+  "solution": {
+    "es": "Hicimos una página con servicios, equipo, horarios y ubicación. Las citas van por Calendly y los mensajes por WhatsApp, así que la clínica maneja todo desde el teléfono.",
+    "en": "We built a website with services, team, hours and location. Bookings run on Calendly and messages go to WhatsApp, so the clinic manages it all from a phone."
+  },
+  "features": [
+    {
+      "es": "Servicios, equipo y horarios",
+      "en": "Services, team and hours"
+    },
+    {
+      "es": "Citas en línea",
+      "en": "Online booking"
+    },
+    {
+      "es": "Botón de WhatsApp en cada página",
+      "en": "A WhatsApp button on every page"
+    },
+    {
+      "es": "Mapa y dirección",
+      "en": "Map and address"
+    }
+  ],
+  "screen": {
+    "src": "/images/projects/clinica-arias.webp",
+    "width": 1350,
+    "height": 844,
+    "alt": {
+      "es": "Inicio de la página de Clínica Arias",
+      "en": "Clínica Arias home page"
+    }
+  },
+  "phone": {
+    "src": "/images/projects/clinica-arias-phone.webp",
+    "width": 390,
+    "height": 798,
+    "alt": {
+      "es": "Clínica Arias en un teléfono",
+      "en": "Clínica Arias on a phone"
+    }
+  },
+  "video": {
+    "src": "/videos/clinica-arias.mp4",
+    "poster": "/videos/clinica-arias.webp",
+    "width": 1134,
+    "height": 708
+  },
+  "gallery": [],
+  "stack": [
+    "Next.js",
+    "React",
+    "Tailwind CSS",
+    "MongoDB",
+    "Calendly",
+    "Resend",
+    "Vercel"
+  ],
+  "links": [
+    {
+      "label": {
+        "es": "Visitar la página",
+        "en": "Visit the website"
+      },
+      "href": "https://www.clinicaariasdent.com"
+    }
+  ]
+}

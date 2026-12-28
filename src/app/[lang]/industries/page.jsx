@@ -14,7 +14,7 @@ const { generateMetadata, render } = createPage({
 export { generateMetadata };
 export const generateStaticParams = () => LOCALES.map((lang) => ({ lang }));
 
-export default render(function Industries({ lang, L }) {
+export default render(async function Industries({ lang, L }) {
   return (
     <OfferPage
       lang={lang}
@@ -27,7 +27,6 @@ export default render(function Industries({ lang, L }) {
         "Cada negocio trabaja distinto. Busque el suyo.",
         "Every business works differently. Find yours."
       )}
-      background="#FFD98A"
     />
   );
 });
