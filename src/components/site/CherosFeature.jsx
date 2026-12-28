@@ -1,4 +1,4 @@
-import Carousel from "@/components/site/Carousel";
+import ScrollGallery from "@/components/site/ScrollGallery";
 import { translator } from "@/lib/translator";
 import Scallop from "@/components/site/Scallop";
 import { type, wrap } from "@/components/site/styles";
@@ -53,9 +53,8 @@ export default function CherosFeature({
             )}
           </p>
         </div>
-        <Carousel
+        <ScrollGallery
           lang={lang}
-          autoPlay
           title={L("Un día en el negocio", "A day at the shop")}
           label={L("Escenas de Cheros POS", "Cheros POS scenes")}
           buttonColor="#151515"

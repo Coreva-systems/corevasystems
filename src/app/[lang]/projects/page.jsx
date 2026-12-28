@@ -1,7 +1,9 @@
-import Image from "next/image";
+import { Button } from "@/components/site/Button";
 import Cats from "@/components/site/Cats";
+import CherosFeature from "@/components/site/CherosFeature";
 import ClinicaAriasFeature from "@/components/site/ClinicaAriasFeature";
 import Closing from "@/components/site/Closing";
+import CuidaCloudDemos from "@/components/site/CuidaCloudDemos";
 import Nubi from "@/components/site/Nubi";
 import PageHead from "@/components/site/PageHead";
 import Scallop from "@/components/site/Scallop";
@@ -50,29 +52,14 @@ export default render(function Projects({ lang, L }) {
         />
       </div>
       <div style={{ height: "clamp(56px, 7vw, 96px)" }} />
-      <Teaser
-        from="#FFFFFF"
-        background={color.yellow}
-        color="#151515"
-        title="Cheros POS"
-        status={L("Producto propio, en diseño.", "My own product, in design.")}
-        text={L(
-          "Un punto de venta para restaurantes, tiendas y ferreterías.",
-          "A point of sale for restaurants, shops and hardware stores."
-        )}
-        art={
-          <Image
-            src="/images/projects/cheros.webp"
-            alt={L("Los personajes de Cheros POS", "The Cheros POS characters")}
-            width={1200}
-            height={750}
-            sizes="(max-width: 860px) 90vw, 640px"
-            style={{ display: "block", width: "100%", height: "auto" }}
-          />
+      <CherosFeature
+        lang={lang}
+        edge="#FFFFFF"
+        action={
+          <Button href={`/${lang}/projects/cheros`} background="#151515">
+            {L("Entrar a Cheros", "Step into Cheros")}
+          </Button>
         }
-        href={`/${lang}/projects/cheros`}
-        action={L("Entrar a Cheros", "Step into Cheros")}
-        buttonBackground="#151515"
       />
       <Teaser
         from={color.yellow}
@@ -108,7 +95,9 @@ export default render(function Projects({ lang, L }) {
         action={L("Entrar a CuidaCloud", "Step into CuidaCloud")}
         buttonBackground="#FFFFFF"
         buttonColor={color.navy}
-      />
+      >
+        <CuidaCloudDemos lang={lang} />
+      </Teaser>
       <TakirosFeature lang={lang} />
       <ClinicaAriasFeature lang={lang} />
       <Scallop from={color.teal} />

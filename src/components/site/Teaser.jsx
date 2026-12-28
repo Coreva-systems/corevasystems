@@ -3,7 +3,7 @@ import Scallop from "@/components/site/Scallop";
 import { type, wrap } from "@/components/site/styles";
 
 // A colored band that introduces a project and links to it. `size="large"` is
-// the homepage version.
+// the homepage version. Children (a gallery, for example) go below, full width.
 export default function Teaser({
   size,
   from,
@@ -17,6 +17,7 @@ export default function Teaser({
   action,
   buttonBackground,
   buttonColor,
+  children,
 }) {
   const large = size === "large";
 
@@ -68,6 +69,11 @@ export default function Teaser({
           {art}
         </div>
       </div>
+      {children && (
+        <div style={{ paddingBottom: "clamp(48px, 6vw, 84px)" }}>
+          {children}
+        </div>
+      )}
     </article>
   );
 }

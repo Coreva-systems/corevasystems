@@ -10,6 +10,8 @@ body {
 }
 
 .site {
+  --header: 75px;
+  --tabs: 0px;
   position: relative;
   overflow-x: clip;
   font-size: 18px;
@@ -147,7 +149,92 @@ body {
   }
 }
 
+/* Picture galleries (ScrollGallery). By default a row you swipe. */
+.gallery {
+  --edge: max(clamp(20px, 5vw, 72px), calc((100vw - 1152px) / 2));
+  --picture: min(84vw, 820px);
+  margin-top: clamp(36px, 4vw, 56px);
+}
+.gallery-bar {
+  padding: 0 var(--edge) 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+.gallery-view {
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding: 0 var(--edge);
+  scrollbar-width: none;
+}
+.gallery-track {
+  width: max-content;
+  display: flex;
+  gap: 24px;
+  margin: 0;
+  padding: 0 var(--edge);
+  list-style: none;
+}
+.gallery-track > li {
+  width: var(--picture);
+  scroll-snap-align: start;
+}
+.gallery-foot {
+  display: none;
+}
+
+/* When motion is welcome and the screen is tall enough, the gallery stays in
+   place while the page scroll moves the pictures. Keep this query the same as
+   PINNED in ScrollGallery.jsx. */
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) and (min-height: 520px) {
+  .gallery {
+    --stage: calc(100svh - var(--header) - var(--tabs));
+    --picture: min(84vw, 820px, calc((var(--stage) - 220px) * 1.6));
+    height: calc(var(--stage) + var(--steps) * 45svh);
+  }
+  .gallery-stage {
+    position: sticky;
+    top: var(--header);
+    height: var(--stage);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    touch-action: pan-y;
+  }
+  .gallery-view {
+    overflow: hidden;
+    scroll-snap-type: none;
+  }
+  .gallery-track {
+    will-change: transform;
+  }
+  .gallery-foot {
+    padding: 18px var(--edge) 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    font-weight: 600;
+  }
+  .gallery-foot button {
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 5px;
+    cursor: pointer;
+  }
+}
+
 @media (max-width: 1080px) {
+  .site {
+    --tabs: 62px;
+  }
   .site-nav,
   .site-header .site-contact {
     display: none;
