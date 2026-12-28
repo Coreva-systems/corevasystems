@@ -17,8 +17,8 @@ import { LOCALES } from "@/lib/locales";
 const { generateMetadata, render } = createPage({
   path: "",
   title: [
-    "Coreva Systems, páginas web y sistemas en El Salvador",
-    "Coreva Systems, websites and software in El Salvador",
+    "Coreva Systems, páginas web y sistemas para El Salvador",
+    "Coreva Systems, websites and software for El Salvador",
   ],
   description: [
     "Páginas web, puntos de venta y sistemas para negocios de El Salvador y Latinoamérica, y clases de tecnología para niños y adultos.",

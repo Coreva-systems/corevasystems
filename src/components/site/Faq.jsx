@@ -60,14 +60,14 @@ export default function Faq({ lang }) {
             }}
           >
             {L(
-              "¿Trabaja fuera de El Salvador?",
-              "Do you work outside El Salvador?"
+              "¿Trabaja en El Salvador y Latinoamérica?",
+              "Do you work in El Salvador and Latin America?"
             )}
           </summary>
           <p style={{ margin: "10px 0 0", maxWidth: "36em" }}>
             {L(
-              "Sí, con negocios de toda Latinoamérica. Todo se puede ver y aprobar desde el teléfono.",
-              "Yes, with businesses across Latin America. You can review and approve everything from your phone."
+              "Sí. Estoy en Los Ángeles y trabajo con negocios de El Salvador y toda Latinoamérica. Todo se puede ver y aprobar desde el teléfono.",
+              "Yes. I’m based in Los Angeles and work with businesses in El Salvador and across Latin America. You can review and approve everything from your phone."
             )}
           </p>
         </details>

@@ -11,7 +11,7 @@ const en = {
       h1: "Terms of Service",
       subtitle: "The terms that apply when you use this site or hire Coreva Systems for a project.",
       lastUpdatedLabel: "Last updated:",
-      lastUpdated: "September 2, 2026",
+      lastUpdated: "December 27, 2026",
       sections: [
         {
           heading: "1. Agreement to terms",
@@ -22,16 +22,15 @@ const en = {
         {
           heading: "2. Services",
           paragraphs: [
-            "Coreva builds custom websites, business automation, and AI-driven systems for service businesses, delivered as one of the fixed-scope tiers described on our Pricing page (Essential Site, Professional Site, Complete System) or as a custom-scoped engagement agreed separately.",
-            "Each tier's included deliverables and post-launch support period are as described on the Pricing page at the time of purchase. Work outside that scope — additional pages, integrations, or revisions beyond what's included — is billed separately and agreed to in writing (including email) before we start it.",
+            "Coreva builds websites, online stores, mobile apps, custom software, business automation, and AI-driven systems. Each project's scope, deliverables, price, and any post-launch support are agreed in writing (including email) before we start.",
+            "Work outside that scope — additional pages, integrations, or revisions — is billed separately and agreed to in writing (including email) before we start it.",
           ],
         },
         {
           heading: "3. Ordering & payment",
           paragraphs: [
-            "Essential Site and Professional Site are purchased directly through our Stripe-hosted checkout at the price shown for your region (United States or Latin America, both billed in USD). Payment is due in full at checkout before we begin work.",
-            "Complete System engagements are scoped on a strategy call first; we'll send an invoice for the agreed amount once scope is confirmed, payable by the due date on the invoice.",
-            "All payments are processed by Stripe. We never see or store your full card number — see our Privacy Policy for how payment and identity information is handled.",
+            "Once the scope and price are confirmed, we'll send an invoice for the agreed amount, payable by the due date on the invoice.",
+            "Card payments are processed by Stripe. We never see or store your full card number — see our Privacy Policy for how payment and identity information is handled.",
           ],
         },
         {
@@ -50,7 +49,7 @@ const en = {
         {
           heading: "6. Identity verification",
           paragraphs: [
-            "For Complete System engagements, we may ask you to complete an identity verification check (via Stripe Identity) before we finalize and send an invoice. This is a fraud-prevention step, not a general requirement for using the Site — see our Privacy Policy for details on what's collected and how it's handled.",
+            "For some projects, we may ask you to complete an identity verification check (via Stripe Identity) before we finalize and send an invoice. This is a fraud-prevention step, not a general requirement for using the Site — see our Privacy Policy for details on what's collected and how it's handled.",
           ],
         },
         {
@@ -69,7 +68,7 @@ const en = {
         {
           heading: "9. Governing law",
           paragraphs: [
-            "These Terms are governed by the laws of [STATE/COUNTRY — to be confirmed], without regard to conflict-of-law principles.",
+            "These Terms are governed by the laws of the State of California, United States, without regard to conflict-of-law principles.",
           ],
         },
         {
@@ -89,18 +88,18 @@ const en = {
     privacy: {
       seo: {
         title: "Privacy Policy",
-        description: "How Coreva Systems collects, uses, and protects your information across the website, contact forms, and payment processing.",
+        description: "How Coreva Systems collects, uses, and protects your information across the website, messages, and payment processing.",
       },
       eyebrow: "LEGAL",
       h1: "Privacy Policy",
       subtitle: "What we collect, why, and how it's handled when you use this site or work with us.",
       lastUpdatedLabel: "Last updated:",
-      lastUpdated: "September 2, 2026",
+      lastUpdated: "December 27, 2026",
       sections: [
         {
           heading: "1. Overview",
           paragraphs: [
-            "This Privacy Policy explains what personal information Coreva Systems (\"Coreva,\" \"we,\" \"us\") collects through corevasystems.com (the \"Site\"), why we collect it, and how it's handled. It applies to visitors, contact-form submissions, and clients who purchase a project.",
+            "This Privacy Policy explains what personal information Coreva Systems (\"Coreva,\" \"we,\" \"us\") collects through corevasystems.com (the \"Site\"), why we collect it, and how it's handled. It applies to visitors, people who contact us, and clients.",
           ],
         },
         {
@@ -109,11 +108,12 @@ const en = {
             "We collect the following categories of information:",
           ],
           list: [
-            "Contact form: the name, email, company, and message you submit when you reach out to us.",
-            "Checkout & payment: handled entirely by Stripe. We receive your email, the amount paid, and payment status — we never see or store your full card number.",
-            "Identity verification (Complete System tier only): if we request identity verification before invoicing, Stripe Identity collects a government-issued ID document (and, depending on the check, a selfie) directly — this is processed and stored by Stripe, not by us. We only receive the verification result (verified, requires input, etc.) and your email.",
+            "Messages: the name, contact details, and message you send when you write to us. Earlier versions of the Site had a contact form, and we may still hold what was sent through it.",
+            "Bookings: if you book a call, our calendar provider, Cal.com, collects your name, email, and the time you choose.",
+            "Payment: card payments are handled entirely by Stripe. We receive your email, the amount paid, and payment status — we never see or store your full card number.",
+            "Identity verification (some projects only): if we request identity verification before invoicing, Stripe Identity collects a government-issued ID document (and, depending on the check, a selfie) directly — this is processed and stored by Stripe, not by us. We only receive the verification result (verified, requires input, etc.) and your email.",
             "Live chat: if you use the live chat widget on the Site, the messages you send and standard technical data (IP address, browser/device type) are collected by our chat provider, Tawk.to, to enable and support the conversation.",
-            "Site analytics & advertising: we use Google Analytics for usage data (pages visited, approximate location, device/browser type), and Google Ads and the Meta (Facebook/Instagram) Pixel to measure ad performance and which page actions (a purchase, booking a call, or submitting a form) followed an ad click — all via cookies.",
+            "Site analytics & advertising: we use Google Analytics for usage data (pages visited, approximate location, device/browser type), and Google Ads and the Meta (Facebook/Instagram) Pixel to measure ad performance and which page actions (a purchase, booking a call, or contacting us) followed an ad click — all via cookies.",
           ],
         },
         {
@@ -129,7 +129,8 @@ const en = {
           ],
           list: [
             "Stripe — payment processing, invoicing, and identity verification.",
-            "Supabase — our database provider, where contact-form submissions and order records are stored.",
+            "Supabase — our database provider, where order records and earlier contact-form submissions are stored.",
+            "Cal.com — call booking.",
             "Google Analytics — site usage analytics.",
             "Google Ads — ad conversion tracking.",
             "Meta (Facebook/Instagram) Pixel — ad conversion tracking.",
@@ -139,13 +140,13 @@ const en = {
         {
           heading: "5. Data retention",
           paragraphs: [
-            "We keep contact-form and order records for as long as needed to support you and meet our legal/accounting obligations. Identity documents are held and retained according to Stripe's own retention policy, not ours — you can request Stripe redact a completed identity verification by contacting us, and we'll pass that request along.",
+            "We keep messages and order records for as long as needed to support you and meet our legal/accounting obligations. Identity documents are held and retained according to Stripe's own retention policy, not ours — you can request Stripe redact a completed identity verification by contacting us, and we'll pass that request along.",
           ],
         },
         {
           heading: "6. Your rights",
           paragraphs: [
-            "You can ask us to access, correct, or delete the personal information we hold about you (contact-form and order records) by emailing hello@corevasystems.com. For information Stripe holds directly (payment and identity data), we'll help route your request to Stripe, or you can contact Stripe directly.",
+            "You can ask us to access, correct, or delete the personal information we hold about you (messages and order records) by emailing hello@corevasystems.com. For information Stripe holds directly (payment and identity data), we'll help route your request to Stripe, or you can contact Stripe directly.",
           ],
         },
         {
