@@ -1,5 +1,5 @@
 import { Button } from "@/components/site/Button";
-import Carousel from "@/components/site/Carousel";
+import CuidaCloudDemos from "@/components/site/CuidaCloudDemos";
 import Nubi from "@/components/site/Nubi";
 import { translator } from "@/lib/translator";
 
@@ -270,57 +270,7 @@ export default function CuidaCloudFeature({ lang }) {
           </div>
         </div>
         <div id="demos">
-          <Carousel
-            lang={lang}
-            title={L(
-              "Dos clínicas ficticias para que lo pruebe hoy",
-              "Two fictional clinics you can try today"
-            )}
-            label={L("Pantallas de las demos", "Demo screens")}
-            buttonColor="#8FC1EA"
-            arrowColor="#14304A"
-            items={[
-              {
-                src: "/images/projects/brisalma-home.webp",
-                width: 1350,
-                height: 844,
-                alt: L(
-                  "Inicio de la demo de Clínica Brisalma",
-                  "Clínica Brisalma demo home page"
-                ),
-                caption: L(
-                  "Clínica Brisalma, demo médica",
-                  "Clínica Brisalma, medical demo"
-                ),
-              },
-              {
-                src: "/images/projects/brisalma-booking.webp",
-                width: 1350,
-                height: 844,
-                alt: L(
-                  "Reserva de cita en Clínica Brisalma, paso 1 de 4",
-                  "Booking at Clínica Brisalma, step 1 of 4"
-                ),
-                caption: L(
-                  "Agendar toma cuatro pasos",
-                  "Booking takes four steps"
-                ),
-              },
-              {
-                src: "/images/projects/brisalma-dental.webp",
-                width: 1350,
-                height: 844,
-                alt: L(
-                  "Inicio de la demo de Brisalma Dental, con las horas disponibles en forma de sonrisa",
-                  "Brisalma Dental demo home page, with open times shaped like a smile"
-                ),
-                caption: L(
-                  "Brisalma Dental, demo para dentistas",
-                  "Brisalma Dental, demo for dentists"
-                ),
-              },
-            ]}
-          />
+          <CuidaCloudDemos lang={lang} />
           <div
             style={{
               maxWidth: "1296px",
