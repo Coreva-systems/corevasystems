@@ -1,10 +1,15 @@
 // What Coreva offers, seen three ways: by service, by problem and by kind of
 // business. SOLUTIONS also have an `outcome`: `summary` there is the problem.
-// Every text is a [Spanish, English] pair.
+// Every text is a [Spanish, English] pair. `picture` is what the homepage shows
+// for a service, taken from a real project.
 
 export const SERVICES = [
   {
     title: ["Páginas web", "Websites"],
+    picture: {
+      src: "/images/projects/clinica-arias.webp",
+      from: "Clínica Arias",
+    },
     summary: [
       "Para que lo encuentren y le escriban.",
       "So people find you and message you.",
@@ -25,6 +30,7 @@ export const SERVICES = [
   },
   {
     title: ["Tiendas en línea", "Online stores"],
+    picture: { src: "/images/projects/cheros-store.webp", from: "Cheros POS" },
     summary: [
       "Catálogo, pagos y pedidos en un solo lugar.",
       "Catalog, payments and orders in one place.",
@@ -44,6 +50,11 @@ export const SERVICES = [
   },
   {
     title: ["Apps para el teléfono", "Mobile apps"],
+    picture: {
+      src: "/images/projects/logistics-phone.webp",
+      from: "Coreva Logistics",
+      phone: true,
+    },
     summary: ["Para Android y iPhone.", "For Android and iPhone."],
     points: [
       [
@@ -64,6 +75,10 @@ export const SERVICES = [
   },
   {
     title: ["Software a la medida", "Custom software"],
+    picture: {
+      src: "/images/projects/cuidacloud-schedule.webp",
+      from: "CuidaCloud",
+    },
     summary: [
       "Un sistema hecho para la forma en que usted trabaja.",
       "Built around the way you work.",
@@ -81,6 +96,10 @@ export const SERVICES = [
   },
   {
     title: ["Automatización con IA", "AI automation"],
+    picture: {
+      src: "/images/projects/logistics-trailers.webp",
+      from: "Coreva Logistics",
+    },
     summary: [
       "Respuestas, recordatorios y tareas que se hacen solas.",
       "Replies, reminders and tasks that run on their own.",
@@ -98,6 +117,10 @@ export const SERVICES = [
   },
   {
     title: ["Nube y mantenimiento", "Cloud and maintenance"],
+    picture: {
+      src: "/images/projects/cuidacloud-portal.webp",
+      from: "CuidaCloud",
+    },
     summary: [
       "Su sistema en línea, con respaldo y al día.",
       "Your system online, backed up and up to date.",
@@ -355,3 +378,17 @@ export const INDUSTRIES = [
     href: "/projects/tagi-academy",
   },
 ];
+
+export const OFFERS = {
+  services: SERVICES,
+  solutions: SOLUTIONS,
+  industries: INDUSTRIES,
+};
+
+// The address of one offer inside its page: /services#mobile-apps
+export const offerId = ({ title }) =>
+  title[1]
+    .toLowerCase()
+    .normalize("NFD")
+    .replace(/[^a-z ]/g, "")
+    .replaceAll(" ", "-");

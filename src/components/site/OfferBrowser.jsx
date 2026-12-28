@@ -1,28 +1,39 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { translator } from "@/lib/translator";
-import { INDUSTRIES, SERVICES, SOLUTIONS } from "@/content/offers";
+import { OFFERS, offerId } from "@/content/offers";
 import { Button } from "@/components/site/Button";
 import Check from "@/components/site/Check";
 import LinkPending from "@/components/site/LinkPending";
 
-const LISTS = {
-  services: SERVICES,
-  solutions: SOLUTIONS,
-  industries: INDUSTRIES,
-};
-
 // A list on one side and the details of the selected item on the other.
 export default function OfferBrowser({ lang, list }) {
   const L = translator(lang);
-  const items = LISTS[list];
+  const items = OFFERS[list];
   const [selected, setSelected] = useState(0);
+  const root = useRef(null);
   const offer = items[selected];
 
+  // The menu links to one offer, such as /services#mobile-apps.
+  useEffect(() => {
+    const openLinked = () => {
+      const id = window.location.hash.slice(1);
+      const linked = items.findIndex((item) => offerId(item) === id);
+      if (linked >= 0) setSelected(linked);
+    };
+    openLinked();
+    const onChange = () => {
+      openLinked();
+      root.current.scrollIntoView({ block: "start" });
+    };
+    window.addEventListener("hashchange", onChange);
+    return () => window.removeEventListener("hashchange", onChange);
+  }, [items]);
+
   return (
-    <section className="wrap offers">
+    <section ref={root} className="wrap offers">
       <div
         role="group"
         className="offer-menu"
