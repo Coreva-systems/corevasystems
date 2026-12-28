@@ -1,0 +1,382 @@
+/* Coreva Systems site: shared frame, menus and animations. */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #ffffff;
+  color: #16142e;
+}
+
+.site {
+  position: relative;
+  overflow-x: clip;
+  font-size: 18px;
+  line-height: 1.55;
+}
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #ffffff;
+  border-bottom: 1px solid #e2e0ec;
+}
+.site-header-inner {
+  max-width: 1296px;
+  margin: 0 auto;
+  padding: 14px clamp(20px, 5vw, 72px);
+  display: flex;
+  align-items: center;
+  gap: 12px 28px;
+  font-size: 17px;
+  font-weight: 500;
+}
+.site-header a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+}
+.site-header .site-brand {
+  gap: 12px;
+  font-size: 21px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+}
+.site-nav {
+  margin-left: auto;
+  display: flex;
+  align-items: center;
+  gap: 0 clamp(14px, 1.9vw, 26px);
+}
+.site-nav a {
+  white-space: nowrap;
+  border-bottom: 4px solid transparent;
+}
+.site-language {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.site-header .site-contact {
+  min-height: 46px;
+  padding: 0 20px;
+  border-radius: 10px;
+  background: #5b3fd6;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Phone menu */
+.tab-bar {
+  display: none;
+  position: sticky;
+  bottom: 0;
+  z-index: 10;
+  background: #ffffff;
+  border-top: 1px solid #d6d5e0;
+  padding: 0 6px env(safe-area-inset-bottom);
+}
+.tab-bar a {
+  flex: 1;
+  min-width: 0;
+  min-height: 62px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+/* Services, solutions and industries */
+.offer-menu {
+  flex: 1 1 300px;
+  min-width: 0;
+  border-top: 1px solid #a9a7bd;
+}
+.offer-menu button {
+  display: block;
+  width: 100%;
+  min-height: 66px;
+  padding: 12px 20px;
+  border: 0;
+  border-bottom: 1px solid #a9a7bd;
+  background: transparent;
+  color: #16142e;
+  font: inherit;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 700;
+  text-align: left;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.offer-menu button:hover {
+  color: #5b3fd6;
+}
+.offer-menu button[aria-pressed="true"] {
+  background: #16142e;
+  color: #ffffff;
+}
+.offer-door {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 10px;
+  transform-origin: 0 50%;
+  transform: perspective(500px) rotateY(-55deg);
+  animation: door-open 0.9s cubic-bezier(0.3, 0.7, 0.2, 1);
+}
+.offer-door > span {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #ffffff;
+}
+@keyframes door-open {
+  0%,
+  25% {
+    transform: perspective(500px) rotateY(0);
+  }
+}
+
+@media (max-width: 1080px) {
+  .site-nav,
+  .site-header .site-contact {
+    display: none;
+  }
+  .site-language {
+    margin-left: auto;
+  }
+  .tab-bar {
+    display: flex;
+  }
+}
+
+@media (max-width: 860px) {
+  .offer-menu {
+    flex-basis: 100%;
+    display: flex;
+    gap: 8px;
+    overflow-x: auto;
+    scrollbar-width: none;
+    border: 0;
+    margin: 0 -20px;
+    padding: 0 20px;
+  }
+  .offer-menu button {
+    width: auto;
+    flex: none;
+    min-height: 52px;
+    padding: 8px 16px;
+    border: 2px solid #16142e;
+    font-size: 18px;
+    white-space: nowrap;
+  }
+}
+
+/* The street: doors open on hover and the shops rise on load */
+.leafL,
+.leafR {
+  transition: transform 0.45s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.leafL {
+  transform-origin: 100% 50%;
+}
+.leafR {
+  transform-origin: 0 50%;
+}
+a:hover .leafL,
+a:focus-visible .leafL {
+  transform: perspective(420px) rotateY(58deg);
+}
+a:hover .leafR,
+a:focus-visible .leafR {
+  transform: perspective(420px) rotateY(-58deg);
+}
+[data-street] {
+  --wait: 0s;
+  clip-path: inset(-10px 0 0 0);
+}
+.loading-screen ~ * [data-street] {
+  --wait: 1.1s;
+}
+html[data-visited] [data-street] {
+  --wait: 0s;
+}
+[data-street] > a {
+  animation: rise 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) var(--wait) backwards;
+}
+[data-street] > a:nth-child(2) {
+  animation-delay: calc(var(--wait) + 0.1s);
+}
+[data-street] > a:nth-child(3) {
+  animation-delay: calc(var(--wait) + 0.2s);
+}
+[data-street] > a:nth-child(4) {
+  animation-delay: calc(var(--wait) + 0.3s);
+}
+[data-street] > a:nth-child(5) {
+  animation-delay: calc(var(--wait) + 0.4s);
+}
+@keyframes rise {
+  from {
+    transform: translateY(100%);
+  }
+}
+
+/* Loading screen: once per visit (see SiteMotion and the root layout) */
+.loading-screen {
+  position: fixed;
+  inset: 0;
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  background: #16142e;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  animation: loading-screen 1.5s cubic-bezier(0.6, 0, 0.3, 1);
+}
+html[data-visited] .loading-screen {
+  display: none;
+}
+.loading-door {
+  transform-origin: 42px 60px;
+  animation: loading-door 1.5s cubic-bezier(0.5, 0, 0.2, 1);
+}
+@keyframes loading-screen {
+  0%,
+  62% {
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+  100% {
+    opacity: 0;
+    visibility: visible;
+    transform: scale(5);
+  }
+}
+@keyframes loading-door {
+  0%,
+  18% {
+    transform: perspective(300px) rotateY(0);
+  }
+  62% {
+    transform: perspective(300px) rotateY(-62deg);
+  }
+}
+
+/* Inner pages slide in, like in an app */
+.site-page {
+  animation: page-in 0.38s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+@keyframes page-in {
+  from {
+    transform: translateX(28px);
+    opacity: 0;
+  }
+}
+
+.directory-list li {
+  animation: page-in 0.35s ease-out backwards;
+}
+.directory-list li:nth-child(2) {
+  animation-delay: 0.05s;
+}
+.directory-list li:nth-child(3) {
+  animation-delay: 0.1s;
+}
+.directory-list li:nth-child(4) {
+  animation-delay: 0.15s;
+}
+.directory-list li:nth-child(5) {
+  animation-delay: 0.2s;
+}
+.directory-list li:nth-child(6) {
+  animation-delay: 0.25s;
+}
+
+/* Things that move while they are on screen (SiteMotion sets data-on) */
+[data-on] .tg-s {
+  animation: tail 1.1s ease-in-out 8 alternate;
+}
+[data-on] .tg-k {
+  animation: blink 2.4s 4;
+}
+[data-anim="nubi"][data-on] {
+  animation:
+    arrive 1.1s cubic-bezier(0.2, 0.8, 0.2, 1),
+    float 3s ease-in-out 1.1s 3;
+}
+[data-anim="colgar"] li {
+  transform-origin: 50% 14px;
+}
+[data-anim="colgar"][data-on] li {
+  animation: swing 1s ease-out;
+}
+@keyframes tail {
+  from {
+    transform: rotate(-7deg);
+  }
+  to {
+    transform: rotate(9deg);
+  }
+}
+@keyframes blink {
+  0%,
+  93%,
+  100% {
+    transform: scaleY(1);
+  }
+  96.5% {
+    transform: scaleY(0.08);
+  }
+}
+@keyframes arrive {
+  from {
+    transform: translateX(70%);
+    opacity: 0;
+  }
+}
+@keyframes float {
+  50% {
+    transform: translateY(-14px);
+  }
+}
+@keyframes swing {
+  0% {
+    transform: rotate(-9deg);
+  }
+  40% {
+    transform: rotate(6deg);
+  }
+  70% {
+    transform: rotate(-3deg);
+  }
+}
+
+:where(a, summary, button, input):focus-visible {
+  outline: 3px solid #4338ca;
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

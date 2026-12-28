@@ -1,10 +1,9 @@
 import { notFound } from "next/navigation";
-import { getDictionary } from "@/lib/getDictionary";
 import { isValidLocale } from "@/lib/locales";
-import HtmlLangSync from "@/components/HtmlLangSync";
-import Navbar from "@/components/Navbar";
-import Footer from "@/components/Footer";
 import BookEmbed from "@/components/BookEmbed";
+import PageHead from "@/components/site/PageHead";
+import Shell from "@/components/site/Shell";
+import { wrap } from "@/components/site/styles";
 
 const BASE_URL = "https://www.corevasystems.com";
 
@@ -14,8 +13,8 @@ export async function generateMetadata({ params }) {
 
   const title =
     lang === "es"
-      ? "Agenda tu llamada | Coreva Systems"
-      : "Schedule Your Call | Coreva Systems";
+      ? "Agenda tu llamada"
+      : "Schedule Your Call";
   const description =
     lang === "es"
       ? "Agenda una sesión estratégica gratuita con Coreva Systems para hablar sobre IA, sitios web y automatización para tu negocio."
@@ -42,24 +41,12 @@ export default async function BookPage({ params }) {
     notFound();
   }
 
-  const dict = getDictionary(lang);
-
   return (
-    <>
-      <HtmlLangSync lang={lang} />
-      <Navbar dict={dict} lang={lang} />
-
-      <main className="min-h-screen bg-white pt-32">
-        <div className="px-6 py-20">
-          <h1 className="mb-8 text-center text-3xl font-bold">
-            {lang === "es" ? "Agenda tu llamada" : "Schedule your call"}
-          </h1>
-
-          <BookEmbed lang={lang} />
-        </div>
-      </main>
-
-      <Footer dict={dict} lang={lang} />
-    </>
+    <Shell lang={lang}>
+      <PageHead title={lang === "es" ? "Agende su llamada" : "Book your call"} />
+      <div style={{ ...wrap, paddingBottom: "clamp(64px, 8vw, 112px)" }}>
+        <BookEmbed lang={lang} />
+      </div>
+    </Shell>
   );
 }

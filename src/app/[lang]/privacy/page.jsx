@@ -2,11 +2,9 @@ import { notFound } from "next/navigation";
 import { getDictionary } from "@/lib/getDictionary";
 import { LOCALES, isValidLocale } from "@/lib/locales";
 import { buildLocalizedMetadata } from "@/lib/seo";
-import HtmlLangSync from "@/components/HtmlLangSync";
-import Navbar from "@/components/Navbar";
-import PageHero from "@/components/PageHero";
 import LegalContent from "@/components/LegalContent";
-import Footer from "@/components/Footer";
+import PageHead from "@/components/site/PageHead";
+import Shell from "@/components/site/Shell";
 
 const PATH = "/privacy";
 
@@ -33,18 +31,13 @@ export default async function PrivacyPage({ params }) {
   const page = dict.pages.privacy;
 
   return (
-    <>
-      <HtmlLangSync lang={lang} />
-      <Navbar dict={dict} lang={lang} />
-      <main className="min-h-screen bg-white text-slate-900 antialiased selection:bg-primary/20">
-        <PageHero eyebrow={page.eyebrow} title={page.h1} subtitle={page.subtitle} />
-        <LegalContent
-          lastUpdatedLabel={page.lastUpdatedLabel}
-          lastUpdated={page.lastUpdated}
-          sections={page.sections}
-        />
-      </main>
-      <Footer dict={dict} lang={lang} />
-    </>
+    <Shell lang={lang}>
+      <PageHead title={page.h1} intro={page.subtitle} />
+      <LegalContent
+        lastUpdatedLabel={page.lastUpdatedLabel}
+        lastUpdated={page.lastUpdated}
+        sections={page.sections}
+      />
+    </Shell>
   );
 }
