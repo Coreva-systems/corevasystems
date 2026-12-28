@@ -78,6 +78,11 @@ export default function Footer({ lang }) {
               </p>
               <p style={{ margin: "8px 0 0", color: "#D9D6F2" }}>
                 Digitalizando El Salvador
+                <br />
+                {L(
+                  "Desde Los Ángeles, California",
+                  "From Los Angeles, California"
+                )}
               </p>
             </div>
             {columns.map(({ title, links }) => (

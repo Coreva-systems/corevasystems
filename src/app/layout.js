@@ -19,7 +19,7 @@ const nunito = localFont({
 
 const SITE_TITLE = "Coreva Systems, digitalizando El Salvador";
 const SITE_DESCRIPTION =
-  "Coreva Systems builds websites, point of sale and software for businesses in El Salvador and Latin America.";
+  "Coreva Systems is an agency in Los Angeles that builds websites, point of sale and software for businesses in El Salvador and Latin America.";
 
 // Runs before the first paint: people who already saw the loading screen in
 // this visit don't see it again.
@@ -41,6 +41,12 @@ const organizationJsonLd = {
   image: "https://www.corevasystems.com/images/og.png",
   description: SITE_DESCRIPTION,
   email: "hello@corevasystems.com",
+  address: {
+    "@type": "PostalAddress",
+    addressLocality: "Los Angeles",
+    addressRegion: "CA",
+    addressCountry: "US",
+  },
   areaServed: ["SV", "LATAM"],
   knowsLanguage: ["en", "es"],
   sameAs: [

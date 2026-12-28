@@ -66,8 +66,8 @@ export default function FounderIntro({ lang }) {
           </p>
           <p style={{ margin: "16px 0 0", fontSize: "20px", maxWidth: "34em" }}>
             {L(
-              "Coreva Systems es mi agencia. Usted habla conmigo de principio a fin, en español o en inglés.",
-              "Coreva Systems is my agency. You talk to me from start to finish, in English or Spanish."
+              "Coreva Systems es mi agencia, con base en Los Ángeles. Usted habla conmigo de principio a fin, en español o en inglés.",
+              "Coreva Systems is my agency, based in Los Angeles. You talk to me from start to finish, in English or Spanish."
             )}
           </p>
           <a
