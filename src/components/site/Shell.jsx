@@ -22,7 +22,7 @@ export default function Shell({ lang, home = false, children }) {
   );
 
   return (
-    <div className="site">
+    <div className="site" lang={lang}>
       <HtmlLangSync lang={lang} />
       <Header lang={lang} menus={menus} />
       <main className={home ? undefined : "site-page"}>{children}</main>

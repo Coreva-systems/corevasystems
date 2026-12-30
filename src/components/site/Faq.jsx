@@ -1,3 +1,4 @@
+import JsonLd from "@/components/JsonLd";
 import { translator } from "@/lib/translator";
 
 const QUESTIONS = [
@@ -10,12 +11,12 @@ const QUESTIONS = [
   },
   {
     question: [
-      "¿Trabajan en El Salvador y Latinoamérica?",
-      "Do you work in El Salvador and Latin America?",
+      "¿Dónde trabajan?",
+      "Where do you work?",
     ],
     answer: [
-      "Sí. Estamos en Los Ángeles y trabajamos con negocios de El Salvador y toda Latinoamérica. Todo se puede ver y aprobar desde el teléfono.",
-      "Yes. We’re based in Los Angeles and work with businesses in El Salvador and across Latin America. You can review and approve everything from your phone.",
+      "Estamos en Los Ángeles. Trabajamos con negocios del sur de California, El Salvador y toda Latinoamérica. Todo se puede ver y aprobar desde el teléfono.",
+      "We’re based in Los Angeles. We work with businesses in Southern California, El Salvador and across Latin America. You can review and approve everything from your phone.",
     ],
   },
   {
@@ -30,17 +31,29 @@ const QUESTIONS = [
   },
 ];
 
-export default function Faq({ lang }) {
+// The same questions, in the format search engines and AI assistants read.
+const faqJsonLd = (questions, L) => ({
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  mainEntity: questions.map(({ question, answer }) => ({
+    "@type": "Question",
+    name: L(...question),
+    acceptedAnswer: { "@type": "Answer", text: L(...answer) },
+  })),
+});
+
+export default function Faq({ lang, questions = QUESTIONS }) {
   const L = translator(lang);
 
   return (
     <section className="band-mist">
+      <JsonLd data={faqJsonLd(questions, L)} />
       <div className="wrap section split">
         <h2 className="h2 split-side">
           {L("Preguntas frecuentes", "Common questions")}
         </h2>
         <div className="split-main faq">
-          {QUESTIONS.map(({ question, answer }, i) => (
+          {questions.map(({ question, answer }, i) => (
             <details key={question[1]} open={i === 0}>
               <summary>{L(...question)}</summary>
               <p>{L(...answer)}</p>

@@ -7,6 +7,8 @@ export const PAGES = {
   projects: { path: "/projects", name: ["Proyectos", "Projects"] },
   academy: { path: "/academy", name: ["Academia", "Academy"] },
   company: { path: "/company", name: ["Empresa", "Company"] },
+  losAngeles: { path: "/los-angeles", name: ["Los Ángeles", "Los Angeles"] },
+  elSalvador: { path: "/el-salvador", name: ["El Salvador", "El Salvador"] },
   contact: { path: "/contact", name: ["Contacto", "Contact"] },
 };
 

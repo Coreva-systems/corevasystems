@@ -11,6 +11,8 @@ const ROUTES = [
   "/solutions",
   "/industries",
   "/projects",
+  "/los-angeles",
+  "/el-salvador",
   "/academy",
   "/company",
   "/contact",

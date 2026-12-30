@@ -36,6 +36,10 @@ export default function Footer({ lang }) {
       links: pages("company", "academy", "contact"),
     },
     {
+      title: L("Dónde trabajamos", "Where we work"),
+      links: pages("losAngeles", "elSalvador"),
+    },
+    {
       title: L("Más", "More"),
       links: [
         [L("Agendar una llamada", "Book a call"), "/book"],

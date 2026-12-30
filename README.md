@@ -13,6 +13,8 @@ npm run dev
 - `src/components/site`: everything you see. Each text has both languages side by side: `L("Servicios", "Services")`.
 - `src/content/offers.js`: services, solutions and industries. Edit them here and every page updates.
 - `src/content/projects`: the projects. Every project uses the same page. See [docs/projects.md](docs/projects.md) to add one or keep them up to date from GitHub.
+- `src/content/places.js`: the Los Angeles and El Salvador pages.
+- `public/llms.txt`: the plain facts AI assistants read. Update it when a service, a place or a product changes.
 - `src/content/navigation.js`: the menu.
 - `src/app/site.css`: menus and animations.
 - `src/dictionaries`: only the Terms and Privacy texts.

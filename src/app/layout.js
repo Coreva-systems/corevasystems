@@ -1,5 +1,6 @@
 import localFont from "next/font/local";
 import Script from "next/script";
+import JsonLd from "@/components/JsonLd";
 import LiveChat from "@/components/LiveChat";
 import "./globals.css";
 
@@ -11,7 +12,7 @@ const familjen = localFont({
 
 const SITE_TITLE = "Coreva Systems, digitalizando El Salvador";
 const SITE_DESCRIPTION =
-  "Coreva Systems is an agency in Los Angeles that builds websites, point of sale and software for businesses in El Salvador and Latin America.";
+  "Coreva Systems is an agency in Los Angeles that builds websites, point of sale and software for businesses in Southern California, El Salvador and Latin America.";
 
 // Runs before the first paint. The loading screen is skipped for people who
 // already saw it in this visit, and on slow or data-saving connections.
@@ -27,6 +28,7 @@ const TAWK_WIDGET_ID = process.env.NEXT_PUBLIC_TAWK_WIDGET_ID;
 const organizationJsonLd = {
   "@context": "https://schema.org",
   "@type": "ProfessionalService",
+  "@id": "https://www.corevasystems.com/#organization",
   name: "Coreva Systems",
   url: "https://www.corevasystems.com",
   logo: "https://www.corevasystems.com/images/og.png",
@@ -39,16 +41,36 @@ const organizationJsonLd = {
     addressRegion: "CA",
     addressCountry: "US",
   },
-  areaServed: ["SV", "LATAM"],
+  areaServed: [
+    { "@type": "City", name: "Los Angeles" },
+    { "@type": "Place", name: "Inland Empire, California" },
+    { "@type": "Place", name: "Southern California" },
+    { "@type": "City", name: "San Salvador" },
+    { "@type": "Country", name: "El Salvador" },
+    { "@type": "Place", name: "Latin America" },
+  ],
+  knowsAbout: [
+    "Web design",
+    "Online stores",
+    "Mobile apps",
+    "Custom software",
+    "AI automation",
+    "Point of sale systems",
+  ],
   knowsLanguage: ["en", "es"],
   sameAs: [
-    "https://www.linkedin.com/in/carloscordovadev/",
+    "https://www.instagram.com/coreva.systems",
     "https://www.instagram.com/coreva.systems.sv",
   ],
   founder: {
     "@type": "Person",
     name: "Carlos Cordova",
     jobTitle: "Founder & Systems Architect",
+    url: "https://www.carloscordova.dev",
+    sameAs: [
+      "https://www.linkedin.com/in/carloscordovadev/",
+      "https://github.com/cordovacarlos22",
+    ],
   },
 };
 
@@ -95,12 +117,7 @@ export default function RootLayout({ children }) {
     <html lang="en" suppressHydrationWarning>
       <body className={familjen.className}>
         <script dangerouslySetInnerHTML={{ __html: VISITED_SCRIPT }} />
-        <Script
-          id="organization-jsonld"
-          type="application/ld+json"
-          strategy="beforeInteractive"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
-        />
+        <JsonLd data={organizationJsonLd} />
         {children}
 
         {(GA_ID || GOOGLE_ADS_ID) && (
