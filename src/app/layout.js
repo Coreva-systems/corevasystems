@@ -10,9 +10,9 @@ const familjen = localFont({
   display: "swap",
 });
 
-const SITE_TITLE = "Coreva Systems, digitalizando El Salvador";
+const SITE_TITLE = "Coreva Systems, websites and software in Los Angeles";
 const SITE_DESCRIPTION =
-  "Coreva Systems is an agency in Los Angeles that builds websites, point of sale and software for businesses in Southern California, El Salvador and Latin America.";
+  "Coreva Systems is a software agency in Los Angeles that builds websites, apps and software for small businesses in Southern California, across the United States and in El Salvador.";
 
 // Runs before the first paint. The loading screen is skipped for people who
 // already saw it in this visit, and on slow or data-saving connections.
@@ -45,9 +45,9 @@ const organizationJsonLd = {
     { "@type": "City", name: "Los Angeles" },
     { "@type": "Place", name: "Inland Empire, California" },
     { "@type": "Place", name: "Southern California" },
+    { "@type": "Country", name: "United States" },
     { "@type": "City", name: "San Salvador" },
     { "@type": "Country", name: "El Salvador" },
-    { "@type": "Place", name: "Latin America" },
   ],
   knowsAbout: [
     "Web design",
@@ -55,7 +55,6 @@ const organizationJsonLd = {
     "Mobile apps",
     "Custom software",
     "AI automation",
-    "Point of sale systems",
   ],
   knowsLanguage: ["en", "es"],
   sameAs: [

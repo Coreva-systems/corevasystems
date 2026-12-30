@@ -37,7 +37,7 @@ export default function Footer({ lang }) {
     },
     {
       title: L("Dónde trabajamos", "Where we work"),
-      links: pages("losAngeles", "elSalvador"),
+      links: pages("losAngeles", "usCompanies", "elSalvador"),
     },
     {
       title: L("Más", "More"),
@@ -78,12 +78,9 @@ export default function Footer({ lang }) {
               Coreva Systems
             </p>
             <p style={{ margin: "8px 0 0", color: "#D9D6F2" }}>
-              Digitalizando El Salvador
+              {L("Páginas web y software", "Websites and software")}
               <br />
-              {L(
-                "Desde Los Ángeles, California",
-                "From Los Angeles, California"
-              )}
+              {L("Los Ángeles, California", "Los Angeles, California")}
             </p>
           </div>
           {columns.map(({ title, links }) => (

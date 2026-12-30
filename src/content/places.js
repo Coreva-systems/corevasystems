@@ -34,8 +34,8 @@ export const PLACES = {
       {
         title: ["Dónde", "Where"],
         text: [
-          "Los condados de Los Ángeles, San Bernardino, Riverside y Orange. Trabajamos a distancia, por mensaje y por llamada.",
-          "Los Angeles, San Bernardino, Riverside and Orange counties. We work remotely, by message and by call.",
+          "Los condados de Los Ángeles, San Bernardino, Riverside y Orange. Por mensaje, por llamada o en persona.",
+          "Los Angeles, San Bernardino, Riverside and Orange counties. By message, by call or in person.",
         ],
       },
       {

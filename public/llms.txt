@@ -1,8 +1,8 @@
 # Coreva Systems
 
-> Coreva Systems is a software and web agency based in Los Angeles, California. It builds websites, online stores, mobile apps, custom software and AI automation for small businesses in Los Angeles, the Inland Empire, Southern California, El Salvador and Latin America. It works in English and Spanish.
+> Coreva Systems is a software agency in Los Angeles, California. It builds websites, online stores, mobile apps, custom software and AI automation for small businesses in Los Angeles, the Inland Empire and Southern California, for companies across the United States, and for businesses in El Salvador. It works in English and Spanish.
 
-Founded by Carlos Cordova, a software engineer. The person who answers is the person who builds the project. Prices are given in writing before work starts.
+Founded by Carlos Cordova, a software engineer. The person who answers is the person who builds the project. Today the team is Carlos, who works with AI coding agents and reviews everything before it goes live. Clients own the code and content once the project is paid. Prices are given in writing before work starts. Coreva does not place staff or developers yet.
 
 ## Services
 
@@ -12,13 +12,14 @@ Founded by Carlos Cordova, a software engineer. The person who answers is the pe
 ## Where it works
 
 - [Los Angeles, the Inland Empire and Southern California](https://www.corevasystems.com/en/los-angeles): Los Angeles, San Bernardino, Riverside and Orange counties
+- [Companies across the United States](https://www.corevasystems.com/en/us-companies): by project or by month
 - [El Salvador](https://www.corevasystems.com/en/el-salvador): San Salvador, Colonia Escalón, San Benito, Santa Tecla, Antiguo Cuscatlán, Santa Ana, San Miguel and Ahuachapán. Remote work; there is no office in El Salvador.
 
 ## Work and products
 
 - [Clínica Arias](https://www.corevasystems.com/en/projects/clinica-arias): website for a dental clinic in Atiquizaya, El Salvador, live since 2024
-- [Cheros POS](https://www.cherospos.com): point of sale for restaurants in El Salvador, in development, with a waiting list
-- [CuidaCloud](https://www.corevasystems.com/en/projects/cuidacloud): software for clinics in El Salvador, in development
+- [Cheros POS](https://www.cherospos.com): point of sale for restaurants in El Salvador, in development, with a waiting list. Not sold in the United States
+- [CuidaCloud](https://www.corevasystems.com/en/projects/cuidacloud): software for clinics in El Salvador only, in development
 - [Tagi Academy](https://tagiacademy.com): online coding and AI school taught in Spanish, not open yet, with a waiting list
 - [All projects](https://www.corevasystems.com/en/projects)
 

@@ -12,14 +12,14 @@ export default function HomeHero({ lang, projects }) {
         <div className="hero-text">
           <h1 className="h1">
             {L(
-              "La puerta de su negocio al mundo digital",
-              "Your business’s door to the digital world"
+              "Páginas web y software para negocios pequeños",
+              "Websites and software for small businesses"
             )}
           </h1>
           <p className="lead">
             {L(
-              "Diseñamos y construimos páginas web, sistemas y apps para negocios de El Salvador y Latinoamérica.",
-              "We design and build websites, software and apps for businesses in El Salvador and Latin America."
+              "Coreva Systems es la agencia de Carlos Cordova, ingeniero de software en Los Ángeles. Habla directo con quien construye su proyecto, en español o en inglés.",
+              "Coreva Systems is run by Carlos Cordova, a software engineer in Los Angeles. You talk directly to the person who builds your project, in English or Spanish."
             )}
           </p>
           <div className="actions">

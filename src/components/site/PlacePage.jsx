@@ -1,6 +1,7 @@
 import { translator } from "@/lib/translator";
 import { PLACES } from "@/content/places";
 import { getProjects } from "@/lib/projects";
+import AcademyBand from "@/components/site/AcademyBand";
 import Closing from "@/components/site/Closing";
 import Faq from "@/components/site/Faq";
 import { MessageButton } from "@/components/site/Button";
@@ -46,6 +47,12 @@ export default async function PlacePage({ lang, place }) {
           ))}
         </div>
       </section>
+      {place === "el-salvador" && (
+        <AcademyBand
+          lang={lang}
+          project={all.find(({ slug }) => slug === "tagi-academy")}
+        />
+      )}
       <Faq lang={lang} questions={questions} />
       <Closing lang={lang} />
     </Shell>

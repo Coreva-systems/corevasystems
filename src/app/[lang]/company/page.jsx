@@ -11,8 +11,8 @@ const { generateMetadata, render } = createPage({
   path: "/company",
   title: ["Empresa", "Company"],
   description: [
-    "Coreva Systems es una agencia de Los Ángeles que construye páginas web, sistemas y apps para El Salvador y Latinoamérica.",
-    "Coreva Systems is a Los Angeles agency that builds websites, software and apps for El Salvador and Latin America.",
+    "Coreva Systems es una agencia de Los Ángeles que construye páginas web, sistemas y apps para negocios de Estados Unidos y El Salvador.",
+    "Coreva Systems is a Los Angeles agency that builds websites, software and apps for businesses in the United States and El Salvador.",
   ],
 });
 
@@ -24,12 +24,12 @@ export default render(async function Company({ lang, L }) {
     <Shell lang={lang}>
       <PageHead
         title={L(
-          "Abrimos la puerta digital de El Salvador",
-          "We’re opening El Salvador’s digital door"
+          "Una agencia pequeña en Los Ángeles",
+          "A small agency in Los Angeles"
         )}
         intro={L(
-          "Coreva Systems es una agencia de software con base en Los Ángeles. Trabajamos con negocios de El Salvador y toda Latinoamérica.",
-          "Coreva Systems is a software agency based in Los Angeles. We work with businesses in El Salvador and across Latin America."
+          "Coreva Systems hace páginas web y software para negocios de Estados Unidos y El Salvador. Quien le contesta es quien lo construye.",
+          "Coreva Systems builds websites and software for businesses in the United States and El Salvador. The person who answers is the person who builds it."
         )}
       />
       <FounderIntro lang={lang} />

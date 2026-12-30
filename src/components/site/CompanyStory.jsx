@@ -70,7 +70,7 @@ export default function CompanyStory({ lang }) {
       <section className="band-mist">
         <div className="wrap section split">
           <h2 className="h2 split-side">
-            {L("Digitalizando El Salvador", "Taking El Salvador digital")}
+            {L("De dónde venimos y a dónde vamos", "Where we’ve been and where we’re going")}
           </h2>
           <ol className="rows timeline split-main">
             {TIMELINE.map(({ year, title, text }) => (

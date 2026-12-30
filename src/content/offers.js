@@ -191,7 +191,7 @@ export const SOLUTIONS = [
     title: ["Cobrar y llevar el inventario", "Take payments and track stock"],
     outcome: [
       "Con Cheros POS, en desarrollo.",
-      "With Cheros POS, in development.",
+      "With Cheros POS, in development for El Salvador.",
     ],
     summary: [
       "Hoy cierra el día sin saber bien cuánto vendió ni qué falta.",
@@ -207,7 +207,7 @@ export const SOLUTIONS = [
     ],
     proof: [
       "Para esto es Cheros POS, en desarrollo.",
-      "This is what Cheros POS is for, in development.",
+      "This is what Cheros POS is for. It opens first in El Salvador.",
     ],
     href: "/projects/cheros",
   },
@@ -215,7 +215,7 @@ export const SOLUTIONS = [
     title: ["Dejar los expedientes de papel", "Leave paper records behind"],
     outcome: [
       "Con CuidaCloud, en desarrollo.",
-      "With CuidaCloud, in development.",
+      "With CuidaCloud, in development for El Salvador.",
     ],
     summary: [
       "Hoy buscan la carpeta mientras el paciente espera.",
@@ -231,7 +231,7 @@ export const SOLUTIONS = [
     ],
     proof: [
       "Para esto es CuidaCloud, en desarrollo.",
-      "This is what CuidaCloud is for, in development.",
+      "This is what CuidaCloud is for. It is only for clinics in El Salvador.",
     ],
     href: "/projects/cuidacloud",
   },
@@ -283,19 +283,19 @@ export const INDUSTRIES = [
     title: ["Clínicas y dentistas", "Clinics and dentists"],
     summary: [
       "Citas, expedientes y recordatorios.",
-      "Appointments, records and reminders.",
+      "Websites and online booking.",
     ],
     points: [
       ["Página con servicios y doctores", "A site with services and doctors"],
-      ["Citas en línea a cualquier hora", "Online booking at any hour"],
+      ["Citas en línea a cualquier hora", "Online booking, with the scheduling tool you choose"],
       [
         "Pacientes que viajan desde Estados Unidos",
-        "Patients traveling from the United States",
+        "In English and Spanish",
       ],
     ],
     proof: [
       "Clínica Arias ya está en línea. CuidaCloud viene en camino.",
-      "Clínica Arias is live. CuidaCloud is on the way.",
+      "Clínica Arias is live. CuidaCloud, our clinic software, is being built for El Salvador only.",
     ],
     href: "/projects/cuidacloud",
   },
@@ -305,11 +305,14 @@ export const INDUSTRIES = [
     points: [
       ["Menú con código QR", "A menu with a QR code"],
       ["Pedidos para llevar o a domicilio", "Orders for pickup or delivery"],
-      ["Punto de venta con Cheros", "Point of sale with Cheros"],
+      [
+        "Punto de venta con Cheros",
+        "Paid through your own Square or Stripe account",
+      ],
     ],
     proof: [
       "Cheros POS se está construyendo para negocios como el suyo.",
-      "Cheros POS is being built for businesses like yours.",
+      "See Cheros POS, our ordering and register system, in development for El Salvador.",
     ],
     href: "/projects/cheros",
   },
@@ -326,7 +329,7 @@ export const INDUSTRIES = [
     ],
     proof: [
       "Cheros POS se está construyendo para tiendas como la suya.",
-      "Cheros POS is being built for shops like yours.",
+      "Cheros POS, our own system, is in development for El Salvador first.",
     ],
     href: "/projects/cheros",
   },
@@ -343,7 +346,7 @@ export const INDUSTRIES = [
     ],
     proof: [
       "Cheros POS se está construyendo también para ferreterías.",
-      "Cheros POS is being built for hardware stores too.",
+      "Cheros POS, our own system, is in development for El Salvador first.",
     ],
     href: "/projects/cheros",
   },

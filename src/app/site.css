@@ -789,6 +789,28 @@ html[data-visited] .hero {
   margin: 0;
   color: var(--muted);
 }
+.answers dt {
+  max-width: 14em;
+}
+.regions > a {
+  display: block;
+  padding-top: 20px;
+  border-top: 3px solid var(--violet);
+}
+.regions > a:hover .h3 {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.founder-home .founder {
+  padding-top: var(--space);
+}
+.next-step p {
+  margin: 0 0 18px;
+  max-width: 32em;
+  font-size: 21px;
+  line-height: 1.5;
+}
 .timeline > * {
   grid-template-columns: 7rem minmax(0, 1fr);
 }

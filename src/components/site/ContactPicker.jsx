@@ -7,15 +7,33 @@ import { translator } from "@/lib/translator";
 import { CONTACT_EMAIL, WHATSAPP_NUMBER, messageUrl } from "@/lib/whatsapp";
 import { Button } from "@/components/site/Button";
 
-// Each need: the button, then how it reads inside the message.
-const NEEDS = [
+// Each need: the button, then how it reads inside the message. The third value
+// keeps a need on one language: the products for El Salvador are only in Spanish.
+const ALL_NEEDS = [
   [
     ["Una página web", "A website"],
     ["una página web", "a website"],
   ],
   [
+    ["Una tienda en línea", "An online store"],
+    ["una tienda en línea", "an online store"],
+  ],
+  [
+    ["Una app", "A mobile app"],
+    ["una app", "a mobile app"],
+  ],
+  [
+    ["Software a la medida", "Custom software"],
+    ["software a la medida", "custom software"],
+  ],
+  [
+    ["Automatizar tareas", "Automate tasks"],
+    ["automatizar tareas", "automating tasks"],
+  ],
+  [
     ["Pedidos por WhatsApp", "WhatsApp orders"],
     ["pedidos por WhatsApp", "WhatsApp orders"],
+    "es",
   ],
   [
     ["Citas en línea", "Online booking"],
@@ -24,20 +42,24 @@ const NEEDS = [
   [
     ["Un punto de venta", "A point of sale"],
     ["un punto de venta", "a point of sale"],
+    "es",
   ],
   [
     ["Un sistema para mi clínica", "Software for my clinic"],
     ["un sistema para mi clínica", "software for my clinic"],
+    "es",
   ],
   [
     ["Clases o campamentos", "Classes or camps"],
     ["clases o campamentos", "classes or camps"],
+    "es",
   ],
 ];
-const NOT_SURE = NEEDS.length;
 
 export default function ContactPicker({ lang, heading: Heading = "h2" }) {
   const L = translator(lang);
+  const NEEDS = ALL_NEEDS.filter(([, , only]) => !only || only === lang);
+  const NOT_SURE = NEEDS.length;
   const [picks, setPicks] = useState([0]);
 
   const toggle = (i) =>

@@ -9,14 +9,18 @@ export const PAGES = {
   company: { path: "/company", name: ["Empresa", "Company"] },
   losAngeles: { path: "/los-angeles", name: ["Los Ángeles", "Los Angeles"] },
   elSalvador: { path: "/el-salvador", name: ["El Salvador", "El Salvador"] },
+  usCompanies: {
+    path: "/us-companies",
+    name: ["Empresas de EE. UU.", "US companies"],
+  },
   contact: { path: "/contact", name: ["Contacto", "Contact"] },
 };
 
 export const HEADER_PAGES = [
   "services",
-  "solutions",
   "industries",
   "projects",
+  "usCompanies",
   "academy",
   "company",
 ];
